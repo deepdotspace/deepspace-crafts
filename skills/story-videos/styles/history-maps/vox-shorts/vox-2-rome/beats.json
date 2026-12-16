@@ -1,0 +1,477 @@
+{
+  "id": "vox-2-rome",
+  "title": "How Rome Took the Mediterranean",
+  "composition": "Vox2Rome",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 38
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "In 264 BC, Rome ruled most of Italy, and nothing beyond it.",
+      "tts": "In two hundred sixty-four BC, Rome ruled most of Italy, and nothing beyond it.",
+      "start": 0.4,
+      "end": 5.5,
+      "words": [
+        {
+          "w": "In",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "two",
+          "start": 0.632,
+          "end": 0.83
+        },
+        {
+          "w": "hundred",
+          "start": 0.922,
+          "end": 1.189
+        },
+        {
+          "w": "sixty-four",
+          "start": 1.259,
+          "end": 1.793
+        },
+        {
+          "w": "BC,",
+          "start": 1.851,
+          "end": 2.35
+        },
+        {
+          "w": "Rome",
+          "start": 2.629,
+          "end": 2.908
+        },
+        {
+          "w": "ruled",
+          "start": 2.943,
+          "end": 3.175
+        },
+        {
+          "w": "most",
+          "start": 3.244,
+          "end": 3.453
+        },
+        {
+          "w": "of",
+          "start": 3.5,
+          "end": 3.546
+        },
+        {
+          "w": "Italy,",
+          "start": 3.604,
+          "end": 3.999
+        },
+        {
+          "w": "and",
+          "start": 4.115,
+          "end": 4.255
+        },
+        {
+          "w": "nothing",
+          "start": 4.336,
+          "end": 4.638
+        },
+        {
+          "w": "beyond",
+          "start": 4.696,
+          "end": 4.998
+        },
+        {
+          "w": "it.",
+          "start": 5.056,
+          "end": 5.508
+        }
+      ]
+    },
+    {
+      "beat": "carthage",
+      "text": "Then came Carthage. Three wars for the sea won Rome Sicily, Spain and North Africa.",
+      "start": 5.9,
+      "end": 11.84,
+      "words": [
+        {
+          "w": "Then",
+          "start": 5.9,
+          "end": 6.144
+        },
+        {
+          "w": "came",
+          "start": 6.213,
+          "end": 6.434
+        },
+        {
+          "w": "Carthage.",
+          "start": 6.492,
+          "end": 7.049
+        },
+        {
+          "w": "Three",
+          "start": 7.746,
+          "end": 8.025
+        },
+        {
+          "w": "wars",
+          "start": 8.083,
+          "end": 8.338
+        },
+        {
+          "w": "for",
+          "start": 8.385,
+          "end": 8.466
+        },
+        {
+          "w": "the",
+          "start": 8.501,
+          "end": 8.57
+        },
+        {
+          "w": "sea",
+          "start": 8.617,
+          "end": 8.826
+        },
+        {
+          "w": "won",
+          "start": 8.884,
+          "end": 9.093
+        },
+        {
+          "w": "Rome",
+          "start": 9.174,
+          "end": 9.453
+        },
+        {
+          "w": "Sicily,",
+          "start": 9.499,
+          "end": 10.045
+        },
+        {
+          "w": "Spain",
+          "start": 10.219,
+          "end": 10.579
+        },
+        {
+          "w": "and",
+          "start": 10.648,
+          "end": 10.788
+        },
+        {
+          "w": "North",
+          "start": 10.846,
+          "end": 11.055
+        },
+        {
+          "w": "Africa.",
+          "start": 11.113,
+          "end": 11.844
+        }
+      ]
+    },
+    {
+      "beat": "east",
+      "text": "Greece and Asia Minor followed. By 60 BC, Roman land wrapped around most of the Mediterranean.",
+      "tts": "Greece and Asia Minor followed. By sixty BC, Roman land wrapped around most of the Mediterranean.",
+      "start": 12.2,
+      "end": 18.88,
+      "words": [
+        {
+          "w": "Greece",
+          "start": 12.2,
+          "end": 12.572
+        },
+        {
+          "w": "and",
+          "start": 12.606,
+          "end": 12.699
+        },
+        {
+          "w": "Asia",
+          "start": 12.815,
+          "end": 13.106
+        },
+        {
+          "w": "Minor",
+          "start": 13.175,
+          "end": 13.442
+        },
+        {
+          "w": "followed.",
+          "start": 13.524,
+          "end": 14.081
+        },
+        {
+          "w": "By",
+          "start": 14.777,
+          "end": 14.986
+        },
+        {
+          "w": "sixty",
+          "start": 15.102,
+          "end": 15.462
+        },
+        {
+          "w": "BC,",
+          "start": 15.532,
+          "end": 16.078
+        },
+        {
+          "w": "Roman",
+          "start": 16.147,
+          "end": 16.438
+        },
+        {
+          "w": "land",
+          "start": 16.496,
+          "end": 16.681
+        },
+        {
+          "w": "wrapped",
+          "start": 16.74,
+          "end": 16.995
+        },
+        {
+          "w": "around",
+          "start": 17.018,
+          "end": 17.262
+        },
+        {
+          "w": "most",
+          "start": 17.378,
+          "end": 17.633
+        },
+        {
+          "w": "of",
+          "start": 17.668,
+          "end": 17.726
+        },
+        {
+          "w": "the",
+          "start": 17.773,
+          "end": 17.842
+        },
+        {
+          "w": "Mediterranean.",
+          "start": 17.877,
+          "end": 18.887
+        }
+      ]
+    },
+    {
+      "beat": "west",
+      "text": "Caesar conquered Gaul. Egypt fell after Cleopatra. Britain was invaded in AD 43.",
+      "tts": "Caesar conquered Gaul. Egypt fell after Cleopatra. Britain was invaded in AD forty-three.",
+      "start": 19.3,
+      "end": 26.12,
+      "words": [
+        {
+          "w": "Caesar",
+          "start": 19.3,
+          "end": 19.672
+        },
+        {
+          "w": "conquered",
+          "start": 19.741,
+          "end": 20.124
+        },
+        {
+          "w": "Gaul.",
+          "start": 20.171,
+          "end": 20.577
+        },
+        {
+          "w": "Egypt",
+          "start": 21.181,
+          "end": 21.541
+        },
+        {
+          "w": "fell",
+          "start": 21.61,
+          "end": 21.854
+        },
+        {
+          "w": "after",
+          "start": 21.924,
+          "end": 22.11
+        },
+        {
+          "w": "Cleopatra.",
+          "start": 22.156,
+          "end": 22.992
+        },
+        {
+          "w": "Britain",
+          "start": 23.689,
+          "end": 24.002
+        },
+        {
+          "w": "was",
+          "start": 24.037,
+          "end": 24.141
+        },
+        {
+          "w": "invaded",
+          "start": 24.199,
+          "end": 24.559
+        },
+        {
+          "w": "in",
+          "start": 24.606,
+          "end": 24.675
+        },
+        {
+          "w": "AD",
+          "start": 24.768,
+          "end": 25.024
+        },
+        {
+          "w": "forty-three.",
+          "start": 25.175,
+          "end": 26.127
+        }
+      ]
+    },
+    {
+      "beat": "peak",
+      "text": "By AD 117, under Trajan, the empire reached its largest size.",
+      "tts": "By AD one hundred seventeen, under Trajan, the empire reached its largest size.",
+      "start": 26.5,
+      "end": 32.02,
+      "words": [
+        {
+          "w": "By",
+          "start": 26.5,
+          "end": 26.79
+        },
+        {
+          "w": "AD",
+          "start": 26.883,
+          "end": 27.173
+        },
+        {
+          "w": "one",
+          "start": 27.348,
+          "end": 27.522
+        },
+        {
+          "w": "hundred",
+          "start": 27.557,
+          "end": 27.824
+        },
+        {
+          "w": "seventeen,",
+          "start": 27.94,
+          "end": 28.636
+        },
+        {
+          "w": "under",
+          "start": 28.787,
+          "end": 28.996
+        },
+        {
+          "w": "Trajan,",
+          "start": 29.054,
+          "end": 29.611
+        },
+        {
+          "w": "the",
+          "start": 29.855,
+          "end": 29.971
+        },
+        {
+          "w": "empire",
+          "start": 30.029,
+          "end": 30.355
+        },
+        {
+          "w": "reached",
+          "start": 30.413,
+          "end": 30.633
+        },
+        {
+          "w": "its",
+          "start": 30.668,
+          "end": 30.784
+        },
+        {
+          "w": "largest",
+          "start": 30.854,
+          "end": 31.237
+        },
+        {
+          "w": "size.",
+          "start": 31.272,
+          "end": 32.026
+        }
+      ]
+    },
+    {
+      "beat": "tag",
+      "text": "Romans called the sea in the middle Mare Nostrum. Our sea.",
+      "start": 32.4,
+      "end": 35.83,
+      "words": [
+        {
+          "w": "Romans",
+          "start": 32.4,
+          "end": 32.783
+        },
+        {
+          "w": "called",
+          "start": 32.841,
+          "end": 33.097
+        },
+        {
+          "w": "the",
+          "start": 33.131,
+          "end": 33.201
+        },
+        {
+          "w": "sea",
+          "start": 33.248,
+          "end": 33.433
+        },
+        {
+          "w": "in",
+          "start": 33.468,
+          "end": 33.526
+        },
+        {
+          "w": "the",
+          "start": 33.561,
+          "end": 33.631
+        },
+        {
+          "w": "middle",
+          "start": 33.689,
+          "end": 33.909
+        },
+        {
+          "w": "Mare",
+          "start": 33.956,
+          "end": 34.153
+        },
+        {
+          "w": "Nostrum.",
+          "start": 34.2,
+          "end": 34.78
+        },
+        {
+          "w": "Our",
+          "start": 34.931,
+          "end": 35.163
+        },
+        {
+          "w": "sea.",
+          "start": 35.233,
+          "end": 35.837
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,29 @@
+{
+  "master": "remotion/out/Vox2Rome-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Vox2Rome-voiced.mp4",
+    "out": "vox-shorts/vox-2-rome/output/vox-2-sfx.mp4",
+    "end_s": 38,
+    "duck": true
+  },
+  "note": "History-map taste: whooshes on the three camera moves, a pop per place chip, a page flip when the year card turns, one soft impact on 'Mare Nostrum'. Times are the real ElevenLabs word starts in beats.json (the shot reads the same times through vo.gen.ts).",
+  "events": [
+    { "at_s": 2.3, "sfx_id": "whoosh-soft", "gain_db": -11, "shot": "hook", "cue": "camera dives to Italy" },
+    { "at_s": 2.63, "sfx_id": "pop-reveal", "gain_db": -12, "shot": "hook", "cue": "ROME chip, on 'Rome'" },
+    { "at_s": 6.49, "sfx_id": "pop-reveal", "gain_db": -12, "shot": "carthage", "cue": "CARTHAGE chip" },
+    { "at_s": 8.9, "sfx_id": "whoosh-wind", "gain_db": -12, "shot": "carthage", "cue": "camera pulls back as the 60 BC extent starts to spread" },
+    { "at_s": 9.5, "sfx_id": "pop-reveal", "gain_db": -13, "optional": true, "shot": "carthage", "cue": "SICILY chip" },
+    { "at_s": 10.22, "sfx_id": "pop-reveal", "gain_db": -13, "optional": true, "shot": "carthage", "cue": "SPAIN chip" },
+    { "at_s": 12.2, "sfx_id": "pop-reveal", "gain_db": -13, "optional": true, "shot": "east", "cue": "GREECE chip" },
+    { "at_s": 12.81, "sfx_id": "pop-reveal", "gain_db": -13, "optional": true, "shot": "east", "cue": "ASIA MINOR chip" },
+    { "at_s": 15.1, "sfx_id": "page-flip", "gain_db": -9, "shot": "east", "cue": "year card turns to 60 BC" },
+    { "at_s": 19.3, "sfx_id": "whoosh-soft", "gain_db": -11, "shot": "west", "cue": "camera widens for Gaul and Britain; AD 117 extent starts" },
+    { "at_s": 20.17, "sfx_id": "pop-reveal", "gain_db": -12, "shot": "west", "cue": "GAUL chip" },
+    { "at_s": 21.18, "sfx_id": "pop-reveal", "gain_db": -12, "shot": "west", "cue": "EGYPT chip" },
+    { "at_s": 23.69, "sfx_id": "pop-reveal", "gain_db": -12, "shot": "west", "cue": "BRITAIN chip" },
+    { "at_s": 27.94, "sfx_id": "page-flip", "gain_db": -9, "shot": "peak", "cue": "year card turns to AD 117" },
+    { "at_s": 33.96, "sfx_id": "impact-soft", "gain_db": -9, "shot": "tag", "cue": "'Mare Nostrum' statement lands" }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "_about": "Which fork skill backs each style. Keys are the style 'src' ids from site/caps.json. 'skill' is the folder holding SKILL.md ('.' for the repo root). 'also' lists other repo paths the skill reads (sibling skills, shared scripts); a repo-root skill copies only SKILL.md plus 'also'. 'exclude' drops paths that are not needed at run time. sync.py copies these at each fork's HEAD.",
+
+  "stickman-cartoon-short": {"fork": "deepdotspace/skill-kaomei-stickman-video-director", "skill": "skills/directing-stickman-videos"},
+  "vox-explainer": {"fork": "deepdotspace/skill-alisa0808-vox-director", "skill": ".", "also": ["scripts", "references", "examples", "package.json"]},
+  "kurzgesagt-explainer": {"fork": "deepdotspace/skill-hellodawood-opus-5.5-kurzgesagt-motion", "skill": ".", "also": ["agents", "examples", "reference", "styles", "template", "tools", "requirements.txt", "EVAL.md"]},
+  "zack-d-3d-explainer": {"fork": "deepdotspace/skill-gooseworks-ai-goose-skills", "skill": "skills/video/render-3d-character-explainer"},
+  "trend:baldy-pov-first-person-story": {"fork": "deepdotspace/skill-higgsfield-ai-skills", "skill": "higgsfield-faceless-video"},
+  "trend:every-rank-ladder-video": {"fork": "deepdotspace/skill-higgsfield-ai-skills", "skill": "higgsfield-faceless-video"},
+  "whiteboard-explainer": {"fork": "deepdotspace/skill-threerocks-sweety-handdraw-video", "skill": "skills/sweety-handdraw-video"},
+  "documentary-video": {"fork": "deepdotspace/skill-higgsfield-ai-skills", "skill": "higgsfield-faceless-video"},
+  "papercut-explainer-reel": {"fork": "deepdotspace/skill-0xs4n4tg-papercut-explainer", "skill": "skills/papercut-explainer", "also": ["skills", "library"]},
+  "map-animation-video": {"fork": "deepdotspace/skill-hassancs91-claude-faceless-shorts-creator", "skill": ".claude/skills/make-vox", "also": ["tools", "remotion", "media/library", "vox-shorts"]},
+
+  "trend:fruit-love-island-drama": {"fork": "deepdotspace/skill-xixihhhh-ai-short-drama-skill", "skill": "skills/dramake", "also": ["skills"]},
+  "trend:ai-pet-micro-drama": {"fork": "deepdotspace/skill-xixihhhh-ai-short-drama-skill", "skill": "skills/dramake", "also": ["skills"]},
+  "ai-short-film-drama": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/storyboard-to-short-film", "also": ["skills/genmedia", "skills/character-design"]},
+  "3d-animated-short": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/storyboard-to-short-film", "also": ["skills/genmedia", "skills/character-design"]},
+
+  "ai-ugc-ad": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/ugc", "also": ["skills/genmedia"]},
+  "personalised-prospect-videos": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/reels-creator", "also": ["skills/genmedia"]},
+  "ai-influencer-video": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/character-design", "also": ["skills/genmedia"]},
+
+  "ai-video-ad": {"fork": "deepdotspace/skill-supercmohq-supercmo-skills", "skill": "skills/generating-ad-videos"},
+  "product-launch-video": {"fork": "deepdotspace/skill-talsiach-take-one", "skill": ".", "also": ["references", "scripts", "assets", "package.json", "THIRD_PARTY.md"]},
+  "viral-ad-clone": {"fork": "deepdotspace/skill-gooseworks-ai-goose-skills", "skill": "skills/video/render-hook-replacement"},
+  "motion-graphics-video": {"fork": "deepdotspace/skill-nateherkai-herk-edit-kit", "skill": ".claude/skills/motion-showreel", "also": [".claude/skills/hyperframes", ".claude/skills/hyperframes-cli"]},
+  "chat-style-video-ad": {"fork": "deepdotspace/skill-gooseworks-ai-goose-skills", "skill": "skills/video/render-imessage-chat"},
+  "real-estate-tour-video": {"fork": "deepdotspace/skill-charlesdove977-re-walkthrough-pro", "skill": "skill"},
+
+  "long-video-to-clips": {"fork": "deepdotspace/skill-browser-use-video-use", "skill": ".", "also": ["helpers", "skills", "pyproject.toml", "install.md"]},
+  "video-translation-dubbing": {"fork": "deepdotspace/skill-elevenlabs-skills", "skill": "dubbing"},
+  "raw-footage-edit": {"fork": "deepdotspace/skill-petergyang-video-short", "skill": "skills/video-short"},
+
+  "product-photography": {"fork": "deepdotspace/skill-motiful-product-shots", "skill": "skills/product-shots", "also": ["skills"]},
+  "static-image-ads": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/product-ad-campaign", "also": ["skills/genmedia", "skills/commercial"]},
+  "ecommerce-listing-images": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/ecommerce-product-photography", "also": ["skills/genmedia"]},
+  "virtual-try-on": {"fork": "deepdotspace/skill-xianyu110-ecommerce-image-skills", "skill": "skills/model-try-on"},
+  "interior-redesign": {"fork": "deepdotspace/skill-zyliu0-interior-vibing", "skill": ".", "also": ["scripts"]},
+  "youtube-thumbnail": {"fork": "deepdotspace/skill-higgsfield-ai-skills", "skill": "higgsfield-youtube-thumbnail"},
+
+  "infographic": {"fork": "deepdotspace/skill-jimliu-baoyu-skills", "skill": "skills/baoyu-infographic", "also": ["skills/baoyu-image-gen"]},
+  "social-carousel": {"fork": "deepdotspace/skill-jimliu-baoyu-skills", "skill": "skills/baoyu-xhs-images", "also": ["skills/baoyu-image-gen"]},
+  "slide-deck": {"fork": "deepdotspace/skill-hugohe3-ppt-master", "skill": "skills/ppt-master", "exclude": ["scripts/tests"]},
+  "knowledge-comic": {"fork": "deepdotspace/skill-jimliu-baoyu-skills", "skill": "skills/baoyu-comic", "also": ["skills/baoyu-image-gen"]},
+  "brand-identity": {"fork": "deepdotspace/skill-higgsfield-ai-skills", "skill": "higgsfield-brandkit"},
+
+  "cinematic-scroll-website": {"fork": "deepdotspace/skill-oso95-scroll-world", "skill": "skills/scroll-world"},
+  "parallax-story-website": {"fork": "deepdotspace/skill-google-gemini-demolab", "skill": "skills/nano-banana-parallax"},
+  "interactive-3d-how-it-works": {"fork": "deepdotspace/skill-moh4696-open-3d-skills", "skill": "skills/exploded-view"},
+  "website-redesign": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/fal-redesign"},
+  "3d-character-select-page": {"fork": "deepdotspace/skill-fal-ai-community-skills", "skill": "skills/fal-regenerate-3d", "also": ["skills/genmedia"]},
+
+  "rigged-3d-character": {"fork": "deepdotspace/skill-rehan-remade-animated-asset-skill", "skill": "skill/animated-asset", "also": ["skill/rpg-character", "tools", "requirements.txt", "examples"]},
+  "3d-printable-model": {"fork": "deepdotspace/skill-gokayfem-image-to-sculpt", "skill": "skills/image-to-sculpt"},
+  "game-sprites-2d-art": {"fork": "deepdotspace/skill-0x0funky-agent-sprite-forge", "skill": "skills/generate2dsprite", "also": ["skills/generate2dmedia", "skills/video2dsprite", "skills/generate2dmap", "skills/codeart2d", "shared", "requirements.txt"]},
+  "pixel-art-scenes": {"fork": "deepdotspace/skill-danielwh2-sprite-stacking", "skill": "skills/sprite-stacking"},
+  "playable-browser-game": {"fork": "deepdotspace/skill-majidmanzarpour-threejs-game-skills", "skill": "skills/threejs-3d-generator"},
+  "3d-model-and-scene": {"fork": "deepdotspace/skill-apekshik-anyscene", "skill": ".", "also": ["generate", "pipeline", "camera", "breakdown", "scenes", "scripts", "docs", "package.json", "package-lock.json"]},
+
+  "google-maps-leads": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-google-maps-leads"},
+  "buying-signal-leads": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-buying-signal-detection"},
+  "company-decision-makers": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-linkedin-company-employees"},
+  "b2b-lead-list": {"fork": "deepdotspace/skill-growthenginenowoslawski-coldoutboundskills", "skill": "skills/perfect-company-list"},
+  "competitor-engagers": {"fork": "deepdotspace/skill-growthenginenowoslawski-coldoutboundskills", "skill": "skills/competitor-engagers"},
+  "influencer-shortlist": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-influencer-brand-collabs"},
+
+  "seo-audit": {"fork": "deepdotspace/skill-agricidaniel-claude-seo", "skill": "skills/seo-audit", "also": ["skills/seo-dataforseo", "scripts", "requirements.txt"]},
+  "ai-search-visibility": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-ai-search-visibility-tracker"},
+  "keyword-serp-research": {"fork": "deepdotspace/skill-illyism-seo-skills", "skill": "seo/dataforseo-serp"},
+
+  "social-trend-report": {"fork": "deepdotspace/skill-mvanhorn-last30days-skill", "skill": "skills/last30days", "exclude": ["assets", "agents"]},
+  "competitor-intel-report": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-easy-competitive-intelligence"},
+  "competitor-ad-research": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-ads-intelligence"},
+  "voice-of-customer-research": {"fork": "deepdotspace/skill-boringmarketer-boring-marketing-skills", "skill": "skills/audience-research", "also": ["skills/start-here/references"]},
+  "ecommerce-product-research": {"fork": "deepdotspace/skill-apify-awesome-skills", "skill": "skills/apify-ecommerce"},
+
+  "music-video": {"fork": "deepdotspace/skill-makevoid-motion-graphics-music-video-skill", "skill": ".claude/skills/motion-graphics-music-video"},
+  "ai-song": {"fork": "deepdotspace/skill-minimax-ai-skills", "skill": "skills/minimax-music-gen"},
+  "ai-podcast-from-sources": {"fork": "deepdotspace/skill-sanjay3290-ai-skills", "skill": "skills/elevenlabs"},
+  "voiceover-sfx-studio": {"fork": "deepdotspace/skill-elevenlabs-skills", "skill": "text-to-speech"},
+  "voice-agent": {"fork": "deepdotspace/skill-elevenlabs-skills", "skill": "agents"}
+}

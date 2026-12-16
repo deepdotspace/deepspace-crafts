@@ -1,0 +1,25 @@
+{
+  "product": "a premium manual hand coffee grinder",
+  "style": "Matte black aluminium, brushed stainless steel and walnut wood: one consistent product family.",
+  "columns": 3,
+  "parts": [
+    {"name": "Crank handle", "metalness": 0.5, "roughness": 0.4, "note": "turn it to drive the burr",
+     "look": "a flat brushed stainless steel crank arm lying horizontal, a round hub at its left end and a turned walnut wood knob standing upright at its right end, seen from the side",
+     "box": [0.13, 0.045, 0], "rotate": [0, 180, 0], "at": [0.05, 0.178, 0], "explode": [0, 0.14, 0], "stage": 0},
+    {"name": "Top cap", "metalness": 0.85, "roughness": 0.35, "note": "holds the shaft centred",
+     "look": "a short wide brushed stainless steel cap, a flat disc with a finely knurled rim and a small hole in its centre",
+     "box": [0.056, 0.016, 0.056], "at": [0, 0.1455, 0], "explode": [0, 0.12, 0], "stage": 1},
+    {"name": "Conical burr", "metalness": 0.85, "roughness": 0.32, "note": "turns on the shaft and cuts the beans",
+     "look": "a thin vertical stainless steel drive shaft with a hardened steel cone-shaped burr with spiral cutting teeth at its bottom end, the wide end of the cone at the bottom",
+     "box": [0.034, 0.115, 0.034], "at": [0, 0.111, 0], "explode": [0, 0.085, 0], "stage": 2},
+    {"name": "Outer burr", "metalness": 0.85, "roughness": 0.35, "note": "fixed ring the cone grinds against",
+     "look": "a short wide stainless steel ring with sharp cutting teeth around its inside, seen from slightly above so the hole shows",
+     "box": [0.04, 0.02, 0.04], "at": [0, 0.078, 0], "explode": [0, -0.04, 0], "stage": 2},
+    {"name": "Body", "metalness": 0.1, "roughness": 0.55, "note": "hopper for the whole beans", "shell": true,
+     "look": "a tall matte black aluminium cylinder with a walnut wood band around its middle, open at the top",
+     "box": [0.056, 0.085, 0.056], "at": [0, 0.1025, 0], "explode": [0, 0, 0], "stage": 1},
+    {"name": "Catch cup", "metalness": 0.1, "roughness": 0.55, "note": "collects the ground coffee",
+     "look": "a short matte black aluminium cup open at the top, the same diameter as the body",
+     "box": [0.054, 0.062, 0.054], "at": [0, 0.0462, 0], "explode": [0, -0.06, 0], "stage": 0}
+  ]
+}

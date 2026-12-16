@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>How a hand grinder works</title>
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+    } }
+  </script>
+  <style>
+    :root { --paper: #eeeae2; --ink: #1d1c1a; --muted: #6f6a62; --accent: #b0602c; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    canvas#gl { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+    .labels { position: fixed; inset: 0; transition: none; }
+    .label { padding: 2px 0; font-size: 14px; }
+    .label b { display: block; font-weight: 620; letter-spacing: .01em; }
+    .label span { display: block; color: var(--muted); font-size: 12.5px; }
+    .leader { fill: none; stroke: rgba(29, 28, 26, .42); stroke-width: 1; }
+    header { position: fixed; left: 50%; top: 26px; transform: translateX(-50%); text-align: center; pointer-events: none; }
+    header .kicker { margin: 0 0 4px; color: var(--accent); font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    header h1 { margin: 0; font-size: clamp(20px, 2.4vw, 30px); font-weight: 650; letter-spacing: -.015em; }
+    .caption { position: fixed; left: 50%; bottom: 34px; transform: translateX(-50%); width: min(560px, calc(100% - 32px)); text-align: center; pointer-events: none; }
+    .caption p { margin: 0; font-size: 16px; color: var(--ink); opacity: 0; transition: opacity .18s; position: absolute; left: 0; right: 0; bottom: 0; }
+    .caption p.on { opacity: 1; transition-delay: .18s; }   /* the old caption fades out before the new one fades in */
+    .steps { height: 520vh; }
+    @media (max-width: 640px) { .labels { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .caption p { transition: none; } }
+  </style>
+</head>
+<body>
+  <canvas id="gl" aria-label="A hand coffee grinder in 3D. Scroll to take it apart."></canvas>
+  <div class="labels" aria-hidden="true"></div>
+  <header><p class="kicker">How it works</p><h1>Inside a hand coffee grinder</h1></header>
+  <!-- one caption per scroll window [from, to) of page progress 0..1 -->
+  <div class="caption">
+    <p data-from="0" data-to="0.13">Six parts and no motor. Scroll to take it apart.</p>
+    <p data-from="0.13" data-to="0.32">The crank lifts off the top and the catch cup unscrews from the bottom.</p>
+    <p data-from="0.32" data-to="0.6">The cap comes away, the shaft draws the conical burr out, and the outer ring drops free.</p>
+    <p data-from="0.6" data-to="0.74">Beans fall from the body into the gap between the turning cone and the fixed ring.</p>
+    <p data-from="0.74" data-to="0.86">In x-ray, the cone slides back down inside the ring.</p>
+    <p data-from="0.86" data-to="1.01">Cut open: the narrower the gap between cone and ring, the finer the grind.</p>
+  </div>
+  <div class="steps"></div>
+  <script type="module" src="./glb-demo.js"></script>
+</body>
+</html>

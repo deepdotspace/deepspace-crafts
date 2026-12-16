@@ -1,0 +1,23 @@
+{
+  "name": "deepspace-crafts",
+  "displayName": "DeepSpace Crafts",
+  "description": "13 crafts for your agent: story and product videos, photos, graphics, websites, 3D and games, leads, SEO, research, voice and music. Every model call runs through DeepSpace, so you need no provider keys.",
+  "version": "0.1.0",
+  "author": {
+    "name": "DeepSpace",
+    "url": "https://deep.space"
+  },
+  "homepage": "https://deep.space",
+  "repository": "https://github.com/deepdotspace/deepspace-crafts",
+  "keywords": [
+    "video",
+    "images",
+    "graphics",
+    "websites",
+    "3d",
+    "leads",
+    "seo",
+    "research",
+    "audio"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "repo": "https://github.com/kaomei/stickman-video-director.git",
+  "commit": "931e883655bf88cc7da8ba96169551edda2c56bb",
+  "path": "skills/directing-stickman-videos",
+  "cache": "stickman",
+  "licence": "Fetched from the public upstream repo, not shipped here. Project artwork and code: MIT. Fonts: SIL OFL 1.1 (assets/fonts/OFL-*.txt). Sound library: CC0 1.0, CC BY 4.0 and CC BY 3.0 per recording (assets/b-audio-library/CREDITS.md). Approved reference films keep the credits in each style folder's CREDITS/README (Kevin MacLeod and Eric Skiff CC BY music, Pixabay effects, Myuu's Tiptoes under the artist's terms); use them as references, not as stock media.",
+  "groups": {
+    "fonts": {
+      "paths": [
+        "assets/fonts"
+      ],
+      "size": "4 MB",
+      "use": "Caption and title fonts for every B style (OFL). Pulled in by each B group."
+    },
+    "audio": {
+      "paths": [
+        "assets/b-audio-library"
+      ],
+      "size": "262 MB",
+      "use": "B sound library: 890 CC0/CC-BY music, SFX and transitions plus catalog. audio-library.mjs and the mixer fetch it automatically."
+    },
+    "previews": {
+      "paths": [
+        "assets/style-previews"
+      ],
+      "size": "1 MB",
+      "use": "Style picker preview images. Fetch before showing the style list."
+    },
+    "a2": {
+      "paths": [
+        "assets/a2"
+      ],
+      "size": "0.1 MB",
+      "use": "A2 style reference stills."
+    },
+    "a6": {
+      "paths": [
+        "assets/a6"
+      ],
+      "size": "2 MB",
+      "use": "A6 Amber Noir reference illustrations."
+    },
+    "a7": {
+      "paths": [
+        "assets/a7"
+      ],
+      "size": "0.1 MB",
+      "use": "A7 Rubber Hose reference stills and validated prompts."
+    },
+    "a8": {
+      "paths": [
+        "assets/a8"
+      ],
+      "size": "0.1 MB",
+      "use": "A8 Studio Ghibli style reference stills."
+    },
+    "b1": {
+      "paths": [
+        "assets/b1",
+        "assets/fonts",
+        "examples/b1"
+      ],
+      "size": "8 MB",
+      "use": "B1 Minimal Line Art approved samples, props (@b1/ images), example project."
+    },
+    "b2": {
+      "paths": [
+        "assets/b2",
+        "assets/b1",
+        "assets/fonts"
+      ],
+      "size": "14 MB",
+      "use": "B2 Colorful Hand-Drawn approved samples; B1 bundled props."
+    },
+    "b3": {
+      "paths": [
+        "assets/b3",
+        "assets/b1",
+        "assets/fonts"
+      ],
+      "size": "14 MB",
+      "use": "B3 Retro TV approved samples; B1 bundled props."
+    },
+    "b4": {
+      "paths": [
+        "assets/b4",
+        "assets/b1",
+        "assets/fonts"
+      ],
+      "size": "44 MB",
+      "use": "B4 Survival Thriller approved samples and style lock; B1 bundled props."
+    },
+    "b5": {
+      "paths": [
+        "assets/b5",
+        "assets/fonts",
+        "examples/b5-mei-event-relay",
+        "examples/b5-causal-interruption"
+      ],
+      "size": "80 MB",
+      "use": "B5 Avatar Explainer approved films, rigs, example scenes and the Mei relay example."
+    },
+    "b6": {
+      "paths": [
+        "assets/b6",
+        "assets/fonts"
+      ],
+      "size": "108 MB",
+      "use": "B6 Meme approved samples, painted pack and character art."
+    },
+    "b7": {
+      "paths": [
+        "assets/b7",
+        "assets/fonts"
+      ],
+      "size": "14 MB",
+      "use": "B7 Pixel Theater approved reference films."
+    },
+    "b8": {
+      "paths": [
+        "assets/b8",
+        "assets/fonts",
+        "examples/b8"
+      ],
+      "size": "73 MB",
+      "use": "B8 Greek Mythology pantheon cast, approved films and example project."
+    },
+    "b9": {
+      "paths": [
+        "assets/b9",
+        "assets/fonts"
+      ],
+      "size": "13 MB",
+      "use": "B9 Whiteboard approved reference films and evidence."
+    },
+    "b10": {
+      "paths": [
+        "assets/b10",
+        "assets/fonts"
+      ],
+      "size": "181 MB",
+      "use": "B10 Slice of Life approved reference films and evidence."
+    }
+  }
+}

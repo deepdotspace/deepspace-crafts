@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "deepspace-crafts",
+  "description": "DeepSpace Crafts for Claude Code.",
+  "owner": {
+    "name": "DeepSpace"
+  },
+  "plugins": [
+    {
+      "name": "deepspace-crafts",
+      "displayName": "DeepSpace Crafts",
+      "description": "13 crafts for your agent, each with several styles. Every model call runs through DeepSpace, so you need no provider keys.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://deep.space"
+    }
+  ]
+}

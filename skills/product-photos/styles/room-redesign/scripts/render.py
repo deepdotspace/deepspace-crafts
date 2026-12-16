@@ -38,6 +38,7 @@ RETRY_BACKOFF = (15, 30, 60, 90)                  # seconds; fal returns 429 und
 POLL_LIMIT_SECONDS = 600                          # stop waiting on a fal job after 10 minutes
 REFUSED = ("429", "Rate limit")                   # refused by the platform, so nothing was charged
 TRANSIENT = REFUSED + ("503", "504", "timed out", "fetch failed")
+CHAT_TIMEOUT_MS = 900_000                          # chat calls answer only when done; the CLI default is 120 s
 
 # ─── Setup ───────────────────────────────────────────────────────────
 
@@ -55,13 +56,14 @@ def ensure_deps():
         sys.exit(1)
 
 
-def deepspace(target: str, body: dict, retry_on: tuple = REFUSED) -> dict:
+def deepspace(target: str, body: dict, retry_on: tuple = REFUSED, timeout_ms: int = 0) -> dict:
     """Call one DeepSpace integration endpoint and return its data. Paid calls retry
     only on a 429 refusal (a timed-out paid call may already be billed); the free
     fal/get-result poll passes TRANSIENT."""
     cli = [shutil.which("deepspace")]
     for attempt in range(len(RETRY_BACKOFF) + 1):
-        r = subprocess.run(cli + ["integrations", "invoke", target, "-f", "-", "--json", "-y"],
+        r = subprocess.run(cli + ["integrations", "invoke", target, "-f", "-", "--json", "-y"]
+                           + (["--timeout", str(timeout_ms)] if timeout_ms else []),
                            input=json.dumps(body), capture_output=True, text=True)
         try:
             res = json.loads(r.stdout)
@@ -189,7 +191,7 @@ FORMAT: Clean readable sections with headers. Not JSON."""
             {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": jpeg_b64(before_path)}},
             {"type": "text", "text": "Analyze this room in full detail for interior design purposes."},
         ]}],
-    })
+    }, timeout_ms=CHAT_TIMEOUT_MS)
     blocks = data.get("content") or []
     analysis = "".join(b.get("text", "") for b in blocks if isinstance(b, dict)) or str(data.get("text", ""))
 

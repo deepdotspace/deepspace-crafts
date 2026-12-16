@@ -24,7 +24,8 @@ deepspace auth login
 
 ## Preflight
 
-- Find the repo root (where `install.sh` lives): `readlink` on the installed skill folder ends in `<root>/skills/papercut-setup`. Look in each harness's skills folder in turn (the table is `harnesses.sh`; typically `~/.claude/skills`, `~/.agents/skills`, `~/.config/opencode/skills`, or the same under `<project>/`). Failing that, `PAPERCUT_HOME=` in `${XDG_CONFIG_HOME:-~/.config}/papercut-explainer/config.env`. If neither exists, the skills probably came from `npx skills add` (skills only, no library). Ask where to clone the repo (default `~/papercut-explainer`), run `git clone https://github.com/deepdotspace/skill-0xs4n4tg-papercut-explainer <dir>`, and use that as the root. The installer then replaces the copied skill folders with links into the checkout (it backs up real folders first). Never guess a path.
+- Find the repo root (where `install.sh` lives). First look two levels above this SKILL.md (`../../install.sh`, next to `library/` and `skills/`): that is the root when the skills run from a full copy, such as the `paper-cut` style folder of the DeepSpace skills pack. Otherwise `readlink` on the installed skill folder ends in `<root>/skills/papercut-setup`. Look in each harness's skills folder in turn (the table is `harnesses.sh`; typically `~/.claude/skills`, `~/.agents/skills`, `~/.config/opencode/skills`, or the same under `<project>/`). Failing that, `PAPERCUT_HOME=` in `${XDG_CONFIG_HOME:-~/.config}/papercut-explainer/config.env`. If none of these exists, the skills came without the library (skills only). Don't clone anything: ask the user to install the DeepSpace story-videos craft (`npx skills add deepdotspace/deepspace-crafts -s story-videos`) and use its `styles/paper-cut/` folder as the root. The installer then replaces the copied skill folders with links into that root (it backs up real folders first). Never guess a path.
+- If the root has `library/` but no `install.sh`, set up Standard by hand instead of steps 1 to 3: write `PAPERCUT_LIB=<absolute path of library/>` into `${XDG_CONFIG_HOME:-~/.config}/papercut-explainer/config.env`; check node 20+, npm, ffmpeg, rsync and python3; run `python3 -m venv ~/.local/share/papercut-explainer/tools-venv`, install `numpy pillow soundfile` into it and add its python as `PAPERCUT_PY=` to the same file; run `npx -y skills@latest add remotion-dev/skills -g -y -a <harness id>`; then `bash library/tools/selftest.sh` if `examples/hello-reel` is present. With no installer there is no scene-agent file, so `papercut-build` builds the scenes itself or uses the harness's own parallel tasks.
 - Run every `install.sh` command from that root. It needs bash, and macOS or Linux (Windows: use WSL).
 - The installer's own prompts need a terminal, which the agent's shell tool lacks. Always pass `--yes` and the answers as flags. Tell the user they can run `./install.sh` themselves for the interactive menu.
 
@@ -38,8 +39,8 @@ Add `--project DIR`, `--skills-dir DIR` or `--target <names>` if the skills went
 - skills installed, config file and `PAPERCUT_LIB`
 - node 20+, npm, ffmpeg, python3
 - Remotion agent skills, Python tools (numpy + Pillow)
-- voice and images: the DeepSpace CLI logged in (ElevenLabs voice, Nano Banana 3 art)
-- local voice (optional): `qwen_tts` importable, a CustomVoice model in the Hugging Face cache
+- voice: `qwen_tts` importable, a CustomVoice model in the Hugging Face cache
+- voice and images through DeepSpace: the CLI logged in (ElevenLabs voice, Nano Banana 3 art)
 - library files present
 
 Then say which install mode that adds up to (see `papercut-explainer`, Install modes).
@@ -50,7 +51,7 @@ Ask only what is still open, in one call (your agent's question tool, for exampl
 
 | Question | Options |
 |---|---|
-| How much? | **Minimal**: skills only, seconds. **Standard** (recommended): render full reels, ~0.7 GB and a few minutes; narrated by ElevenLabs through DeepSpace when the CLI is logged in, else a placeholder voice. **Full**: Standard + free local voiceover, +4-6 GB (a 1.5 GB venv plus a 2.3 or 4.2 GB model) and a 2-minute smoke test. **Custom**: pick components. |
+| How much? | **Minimal**: skills only, seconds. **Standard**: render with a placeholder voice, ~0.7 GB and a few minutes. **Full**: Standard + local voiceover, +4-6 GB (a 1.5 GB venv plus a 2.3 or 4.2 GB model) and a 2-minute smoke test. **Custom**: pick components. With the DeepSpace CLI logged in, Standard is enough for a narrated reel (ElevenLabs, `papercut-voice` path D); recommend it. |
 | Which agents? | **Detected on this machine** (default, `--target auto`; Claude Code if none), a list such as `--target claude,codex,gemini`, or `--target all`. Names are in `harnesses.sh`; the README's *Works with* table says which are tested. |
 | Where do the skills go? | User-wide (the default) or one project (`--project DIR`). |
 | Copy or link? | Symlink (default, updates with `git pull`) or `--copy` (a snapshot). |

@@ -25,8 +25,9 @@ const HERE = dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$
 const REPO = resolve(HERE, '..');
 const SPEND_LOG = join(REPO, 'generate', 'spend.jsonl');
 
-/** Budget is unlimited per the user; this only guards against runaway loops. */
-const TOTAL_CAP = 1000;
+/** Stops paid calls once generate/spend.jsonl (every scene so far) would pass this total. Set ANYSCENE_BUDGET_USD to the
+ *  total the user approved (see SKILL.md "Before you start"); the default only covers concept images and a few test props. */
+const TOTAL_CAP = Number(process.env.ANYSCENE_BUDGET_USD || 20);
 
 /** Rough per-call estimates for the log (fal pricing API, 2026-10-27; GPT Image is token-billed, so estimated). */
 const EST = { image: 0.25, 'tripo-h31': 0.6, 'tripo-p2': 0.6, meshy: 0.8 };
@@ -77,13 +78,15 @@ async function run(endpoint, input, { est, meta = {}, timeoutMin = 30, pending =
       job = JSON.parse(await readFile(pending, 'utf8'));
       await ds('fal/get-result', { request_id: job.request_id });  // still known?
       console.log(`resuming ${endpoint} ${job.request_id}`);
-    } catch {
-      job = null;  // expired or unknown: submit again
+    } catch (e) {
+      // Only a job DeepSpace no longer knows is submitted again; any other error may hide a live, billed job.
+      if (!/not found/i.test(e.message)) throw new Error(`${e.message} (request ${job.request_id} not resubmitted; delete ${pending} to submit a new one)`);
+      job = null;
     }
   }
   if (!job) {
     const spent = (await readSpend()).reduce((s, r) => s + r.est_usd, 0);
-    if (spent + est > TOTAL_CAP) throw new Error(`BUDGET: total would reach $${(spent + est).toFixed(2)} > $${TOTAL_CAP}. Stop and report.`);
+    if (spent + est > TOTAL_CAP) throw new Error(`BUDGET: total would reach $${(spent + est).toFixed(2)} > $${TOTAL_CAP} (ANYSCENE_BUDGET_USD). Stop and report.`);
     // maxCostUsd is a hold, not a cap: the run is charged fal's actual cost. Twice the estimate leaves room above it.
     job = { request_id: (await ds('fal/run-model', { model_id: endpoint, input, maxCostUsd: Math.max(2, 2 * est) })).jobId };
     await logSpend({ endpoint, est_usd: est, request_id: job.request_id, ...meta });

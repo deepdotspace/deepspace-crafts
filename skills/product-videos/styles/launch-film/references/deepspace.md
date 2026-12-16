@@ -55,4 +55,4 @@ deepspace integrations invoke fal/run-model --json -y -f job.json   # job.json: 
 deepspace integrations invoke fal/get-result --json -y -d '{"request_id":"<jobId>"}'   # every ~6 s, for at most 20 minutes, until data.status is COMPLETED (media in data.output); FAILED, ERROR or CANCELLED is final
 deepspace integrations invoke elevenlabs/generate-speech --json -y -f speech.json   # speech.json: {"text":"...","voice_id":"..."}; data.audioUrl is a data URL: decode it to a file
 ```
-`maxCostUsd` is a hold, not the price: the job is charged its real cost. Models priced per compute second or per "unit" (Nano Banana) need a hold of at least $2; `ds.mjs` holds $3 unless you pass another number.
+`maxCostUsd` is a hold, not the price: the job is charged its real cost. Models priced per compute second or per "unit" (Nano Banana) need a hold of at least $2; `ds.mjs` holds $5 (enough for a 15 s 720p Seedance clip) unless you pass another number.

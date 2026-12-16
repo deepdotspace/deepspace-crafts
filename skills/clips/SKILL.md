@@ -29,11 +29,15 @@ Every model and data call runs through DeepSpace (`deepspace integrations invoke
 | Style | Looks like | Read next | Example prompt |
 |---|---|---|---|
 | Viral clips | Podcast to captioned shorts | [styles/viral-clips/SKILL.md](styles/viral-clips/SKILL.md) | Cut this podcast into five vertical clips with captions, best moments first. |
-| Dubbing | Same voice, new language | [styles/dubbing/SKILL.md](styles/dubbing/SKILL.md) | Dub this video into Spanish, Hindi and Japanese in my own voice. |
-| Raw footage edit | Cuts, captions, B-roll | [styles/raw-footage-edit/SKILL.md](styles/raw-footage-edit/SKILL.md) | Edit this raw footage into a 60-second video with captions and B-roll. |
+| Dubbing | Same voice, new language | [styles/dubbing/dubbing/SKILL.md](styles/dubbing/dubbing/SKILL.md) | Dub this video into Spanish, Hindi and Japanese in my own voice. |
+| Raw footage edit | Cuts, captions, B-roll | [styles/raw-footage-edit/skills/video-short/SKILL.md](styles/raw-footage-edit/skills/video-short/SKILL.md) | Edit this raw footage into a 60-second video with captions and B-roll. |
 
 ## How to use a style
 
 If the user named a style, use it. Otherwise pick the closest one to their request, or offer these styles and let them choose. Then read that style's SKILL.md and follow it exactly.
 
-Each style is an author's skill copied into `styles/<style>/`. Paths in its files are relative to the file they appear in. Where a style mentions `${CLAUDE_SKILL_DIR}`, use the folder holding that style's SKILL.md; where it mentions `${CLAUDE_PLUGIN_ROOT}` or the repo root, use `styles/<style>/`. Each style folder keeps its author's LICENSE.
+Each style is an author's skill copied into `styles/<style>/` in its repo's own layout, keeping only the files the style needs. So `styles/<style>/` is the repo root: paths from the repo root, paths under `${CLAUDE_PLUGIN_ROOT}`, and relative paths (from the file they appear in) all resolve inside it. `${CLAUDE_SKILL_DIR}` is the folder holding the SKILL.md you are following.
+
+Some styles hand work to another skill by name, such as `product-shots-image-gen` or `Skill("product-shots-image-gen", ...)`. Those skills are not installed on their own: they are folders in the same style, here `styles/studio-photoshoot/skills/product-shots-image-gen/`. Read that folder's SKILL.md and follow it. If the style has no folder for a named skill, that step is optional, so carry on without it.
+
+Each style folder keeps its author's LICENSE, and a style under Apache-2.0 also has a CHANGES.md listing the files DeepSpace modified.

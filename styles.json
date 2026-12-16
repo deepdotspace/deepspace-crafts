@@ -7,11 +7,11 @@
     "fork": "deepdotspace/skill-kaomei-stickman-video-director",
     "upstream": "kaomei/stickman-video-director",
     "skill": "skills/directing-stickman-videos",
-    "commit": "7b1f6ceef151000b1e068f21a2f731f1bceb6282",
+    "commit": "20704ec0463707153b7e22508da63d0f8217f229",
     "status": "shipped",
-    "path": "skills/story-videos/styles/stickman/SKILL.md",
+    "path": "skills/story-videos/styles/stickman/skills/directing-stickman-videos/SKILL.md",
     "licence": "MIT",
-    "size_kb": 4292
+    "size_kb": 4295
   },
   {
     "capability": "story-videos",
@@ -35,11 +35,11 @@
     "fork": "deepdotspace/skill-hellodawood-opus-5.5-kurzgesagt-motion",
     "upstream": "hellodawood/opus-5.5-kurzgesagt-motion",
     "skill": ".",
-    "commit": "9000d934cf851b9f5f52a0e41c990b8001098134",
+    "commit": "50daef6f375664e5174e3cb57453b2163197fa4d",
     "status": "shipped",
     "path": "skills/story-videos/styles/kurzgesagt/SKILL.md",
     "licence": "MIT",
-    "size_kb": 168
+    "size_kb": 169
   },
   {
     "capability": "story-videos",
@@ -49,11 +49,11 @@
     "fork": "deepdotspace/skill-gooseworks-ai-goose-skills",
     "upstream": "gooseworks-ai/goose-skills",
     "skill": "skills/video/render-3d-character-explainer",
-    "commit": "188b46152ceaed3534e5117a9cff872dab176b0c",
+    "commit": "4aa343fbecd7caa59d74ce10d2a2c9cbd5bbdea6",
     "status": "shipped",
-    "path": "skills/story-videos/styles/zack-d-films/SKILL.md",
+    "path": "skills/story-videos/styles/zack-d-films/skills/video/render-3d-character-explainer/SKILL.md",
     "licence": "MIT",
-    "size_kb": 42
+    "size_kb": 52
   },
   {
     "capability": "story-videos",
@@ -63,11 +63,11 @@
     "fork": "deepdotspace/skill-higgsfield-ai-skills",
     "upstream": "higgsfield-ai/skills",
     "skill": "higgsfield-faceless-video",
-    "commit": "e4cc22318584de8a0f4771140f996bd03a9c1992",
+    "commit": "fbebee1646368d4aaf3b82b3fb0b5dfa3e3a4df8",
     "status": "shipped",
-    "path": "skills/story-videos/styles/baldy-pov/SKILL.md",
+    "path": "skills/story-videos/styles/baldy-pov/higgsfield-faceless-video/SKILL.md",
     "licence": "MIT",
-    "size_kb": 254
+    "size_kb": 287
   },
   {
     "capability": "story-videos",
@@ -77,11 +77,11 @@
     "fork": "deepdotspace/skill-higgsfield-ai-skills",
     "upstream": "higgsfield-ai/skills",
     "skill": "higgsfield-faceless-video",
-    "commit": "e4cc22318584de8a0f4771140f996bd03a9c1992",
+    "commit": "fbebee1646368d4aaf3b82b3fb0b5dfa3e3a4df8",
     "status": "shipped",
-    "path": "skills/story-videos/styles/every-rank/SKILL.md",
+    "path": "skills/story-videos/styles/every-rank/higgsfield-faceless-video/SKILL.md",
     "licence": "MIT",
-    "size_kb": 254
+    "size_kb": 287
   },
   {
     "capability": "story-videos",
@@ -93,7 +93,7 @@
     "skill": "skills/sweety-handdraw-video",
     "commit": "7536df8cec4d4e776f822283a385e35e7c82bdea",
     "status": "shipped",
-    "path": "skills/story-videos/styles/whiteboard/SKILL.md",
+    "path": "skills/story-videos/styles/whiteboard/skills/sweety-handdraw-video/SKILL.md",
     "licence": "MIT",
     "size_kb": 3329
   },
@@ -105,11 +105,11 @@
     "fork": "deepdotspace/skill-higgsfield-ai-skills",
     "upstream": "higgsfield-ai/skills",
     "skill": "higgsfield-faceless-video",
-    "commit": "e4cc22318584de8a0f4771140f996bd03a9c1992",
+    "commit": "fbebee1646368d4aaf3b82b3fb0b5dfa3e3a4df8",
     "status": "shipped",
-    "path": "skills/story-videos/styles/documentary/SKILL.md",
+    "path": "skills/story-videos/styles/documentary/higgsfield-faceless-video/SKILL.md",
     "licence": "MIT",
-    "size_kb": 254
+    "size_kb": 287
   },
   {
     "capability": "story-videos",
@@ -119,11 +119,11 @@
     "fork": "deepdotspace/skill-0xs4n4tg-papercut-explainer",
     "upstream": "0xS4N4TG/papercut-explainer",
     "skill": "skills/papercut-explainer",
-    "commit": "dfdc4287bc3553b441077848ea655d6894f750a3",
+    "commit": "5f9e8a876f5fbf926915b1b4a5fa15c289c09932",
     "status": "shipped",
     "path": "skills/story-videos/styles/paper-cut/skills/papercut-explainer/SKILL.md",
     "licence": "MIT",
-    "size_kb": 14776
+    "size_kb": 14812
   },
   {
     "capability": "story-videos",
@@ -133,11 +133,11 @@
     "fork": "deepdotspace/skill-hassancs91-claude-faceless-shorts-creator",
     "upstream": "hassancs91/claude-faceless-shorts-creator",
     "skill": ".claude/skills/make-vox",
-    "commit": "99eaf39da504ec12d7aa1291a625be6ef3443e2e",
+    "commit": "79d020ee579befb05debb514cb94133c3583a716",
     "status": "shipped",
     "path": "skills/story-videos/styles/history-maps/.claude/skills/make-vox/SKILL.md",
     "licence": "MIT",
-    "size_kb": 9493
+    "size_kb": 9524
   },
   {
     "capability": "character-series",
@@ -147,11 +147,11 @@
     "fork": "deepdotspace/skill-xixihhhh-ai-short-drama-skill",
     "upstream": "xixihhhh/ai-short-drama-skill",
     "skill": "skills/dramake",
-    "commit": "e907f5228b950d06f2af59a3d25183c7cdbffb0b",
+    "commit": "1b0a24e432858470d52c18fa043c1c84341e8a8f",
     "status": "shipped",
-    "path": "skills/character-series/styles/fruit-love-island/dramake/SKILL.md",
+    "path": "skills/character-series/styles/fruit-love-island/skills/dramake/SKILL.en.md",
     "licence": "MIT",
-    "size_kb": 491
+    "size_kb": 505
   },
   {
     "capability": "character-series",
@@ -161,11 +161,11 @@
     "fork": "deepdotspace/skill-xixihhhh-ai-short-drama-skill",
     "upstream": "xixihhhh/ai-short-drama-skill",
     "skill": "skills/dramake",
-    "commit": "e907f5228b950d06f2af59a3d25183c7cdbffb0b",
+    "commit": "1b0a24e432858470d52c18fa043c1c84341e8a8f",
     "status": "shipped",
-    "path": "skills/character-series/styles/pet-micro-drama/dramake/SKILL.md",
+    "path": "skills/character-series/styles/pet-micro-drama/skills/dramake/SKILL.en.md",
     "licence": "MIT",
-    "size_kb": 491
+    "size_kb": 505
   },
   {
     "capability": "character-series",
@@ -175,11 +175,11 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/storyboard-to-short-film",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/character-series/styles/anime-series/storyboard-to-short-film/SKILL.md",
+    "path": "skills/character-series/styles/anime-series/skills/storyboard-to-short-film/SKILL.md",
     "licence": "MIT",
-    "size_kb": 32
+    "size_kb": 91
   },
   {
     "capability": "character-series",
@@ -189,11 +189,11 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/storyboard-to-short-film",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/character-series/styles/3d-animated-short/storyboard-to-short-film/SKILL.md",
+    "path": "skills/character-series/styles/3d-animated-short/skills/storyboard-to-short-film/SKILL.md",
     "licence": "MIT",
-    "size_kb": 32
+    "size_kb": 91
   },
   {
     "capability": "presenter-videos",
@@ -203,11 +203,11 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/ugc",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/presenter-videos/styles/ugc-ad/ugc/SKILL.md",
+    "path": "skills/presenter-videos/styles/ugc-ad/skills/ugc/SKILL.md",
     "licence": "MIT",
-    "size_kb": 32
+    "size_kb": 92
   },
   {
     "capability": "presenter-videos",
@@ -217,9 +217,9 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/reels-creator",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/presenter-videos/styles/personal-prospect-video/reels-creator/SKILL.md",
+    "path": "skills/presenter-videos/styles/personal-prospect-video/skills/reels-creator/SKILL.md",
     "licence": "MIT",
     "size_kb": 186
   },
@@ -231,11 +231,11 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/character-design",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/presenter-videos/styles/ai-influencer/character-design/SKILL.md",
+    "path": "skills/presenter-videos/styles/ai-influencer/skills/character-design/SKILL.md",
     "licence": "MIT",
-    "size_kb": 28
+    "size_kb": 34
   },
   {
     "capability": "product-videos",
@@ -245,11 +245,11 @@
     "fork": "deepdotspace/skill-supercmohq-supercmo-skills",
     "upstream": "SupercmoHQ/superCMO-skills",
     "skill": "skills/generating-ad-videos",
-    "commit": "7d65638525707b69bf71627fd0538f11d95f18c9",
+    "commit": "5bd193ae4b2882da0c0da5f1c4c28e3974c297f7",
     "status": "shipped",
-    "path": "skills/product-videos/styles/cinematic-ad/SKILL.md",
+    "path": "skills/product-videos/styles/cinematic-ad/skills/generating-ad-videos/SKILL.md",
     "licence": "Apache-2.0",
-    "size_kb": 31
+    "size_kb": 179
   },
   {
     "capability": "product-videos",
@@ -259,7 +259,7 @@
     "fork": "deepdotspace/skill-talsiach-take-one",
     "upstream": "talsiach/take-one",
     "skill": ".",
-    "commit": "e15f11ba818225e17134a312ac211558b3ec7e31",
+    "commit": "d5d172fad5e32f890de5487ff248d1d78ff8cb4a",
     "status": "shipped",
     "path": "skills/product-videos/styles/launch-film/SKILL.md",
     "licence": "MIT",
@@ -273,11 +273,11 @@
     "fork": "deepdotspace/skill-gooseworks-ai-goose-skills",
     "upstream": "gooseworks-ai/goose-skills",
     "skill": "skills/video/render-hook-replacement",
-    "commit": "188b46152ceaed3534e5117a9cff872dab176b0c",
+    "commit": "4aa343fbecd7caa59d74ce10d2a2c9cbd5bbdea6",
     "status": "shipped",
-    "path": "skills/product-videos/styles/clone-a-winning-ad/SKILL.md",
+    "path": "skills/product-videos/styles/clone-a-winning-ad/skills/video/render-hook-replacement/SKILL.md",
     "licence": "MIT",
-    "size_kb": 64
+    "size_kb": 73
   },
   {
     "capability": "product-videos",
@@ -287,11 +287,11 @@
     "fork": "deepdotspace/skill-nateherkai-herk-edit-kit",
     "upstream": "nateherkai/herk-edit-kit",
     "skill": ".claude/skills/motion-showreel",
-    "commit": "3a57a6fb25c4b5cd1bc1df4fed5a34caff55b88d",
+    "commit": "e5cc28cf71b98bfe6dc3e474c2fca39b6247ed60",
     "status": "shipped",
-    "path": "skills/product-videos/styles/motion-graphics/motion-showreel/SKILL.md",
+    "path": "skills/product-videos/styles/motion-graphics/.claude/skills/motion-showreel/SKILL.md",
     "licence": "MIT",
-    "size_kb": 219
+    "size_kb": 287
   },
   {
     "capability": "product-videos",
@@ -301,9 +301,9 @@
     "fork": "deepdotspace/skill-gooseworks-ai-goose-skills",
     "upstream": "gooseworks-ai/goose-skills",
     "skill": "skills/video/render-imessage-chat",
-    "commit": "188b46152ceaed3534e5117a9cff872dab176b0c",
+    "commit": "4aa343fbecd7caa59d74ce10d2a2c9cbd5bbdea6",
     "status": "shipped",
-    "path": "skills/product-videos/styles/chat-style-ad/SKILL.md",
+    "path": "skills/product-videos/styles/chat-style-ad/skills/video/render-imessage-chat/SKILL.md",
     "licence": "MIT",
     "size_kb": 210
   },
@@ -317,7 +317,7 @@
     "skill": "skill",
     "commit": "121d74b80f3ff9a222a97328c86c2502b1fbd806",
     "status": "shipped",
-    "path": "skills/product-videos/styles/property-tour/SKILL.md",
+    "path": "skills/product-videos/styles/property-tour/skill/SKILL.md",
     "licence": "MIT",
     "size_kb": 38
   },
@@ -343,9 +343,9 @@
     "fork": "deepdotspace/skill-elevenlabs-skills",
     "upstream": "elevenlabs/skills",
     "skill": "dubbing",
-    "commit": "52d9be6a29d8de4c9453aa224700160e260fb970",
+    "commit": "2d31ca1430dba0df5a2c47cecb8757a23e8335e6",
     "status": "shipped",
-    "path": "skills/clips/styles/dubbing/SKILL.md",
+    "path": "skills/clips/styles/dubbing/dubbing/SKILL.md",
     "licence": "MIT",
     "size_kb": 26
   },
@@ -357,9 +357,9 @@
     "fork": "deepdotspace/skill-petergyang-video-short",
     "upstream": "petergyang/video-short",
     "skill": "skills/video-short",
-    "commit": "e1bef127d2f2338d396e51ea6b0d781e2e304334",
+    "commit": "3ca2bdd0c2c719b8130beb63bddeef57bbf0a9c9",
     "status": "shipped",
-    "path": "skills/clips/styles/raw-footage-edit/SKILL.md",
+    "path": "skills/clips/styles/raw-footage-edit/skills/video-short/SKILL.md",
     "licence": "MIT",
     "size_kb": 480
   },
@@ -371,9 +371,9 @@
     "fork": "deepdotspace/skill-motiful-product-shots",
     "upstream": "motiful/product-shots",
     "skill": "skills/product-shots",
-    "commit": "46182ad78ae2988b5c4ff7cc2337011e734c6a83",
+    "commit": "481c3a8b1725d7b5ac39e63fd1ab9514176560b2",
     "status": "shipped",
-    "path": "skills/product-photos/styles/studio-photoshoot/product-shots/SKILL.md",
+    "path": "skills/product-photos/styles/studio-photoshoot/skills/product-shots/SKILL.md",
     "licence": "MIT",
     "size_kb": 365
   },
@@ -385,11 +385,11 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/product-ad-campaign",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/product-photos/styles/static-ads/product-ad-campaign/SKILL.md",
+    "path": "skills/product-photos/styles/static-ads/skills/product-ad-campaign/SKILL.md",
     "licence": "MIT",
-    "size_kb": 34
+    "size_kb": 92
   },
   {
     "capability": "product-photos",
@@ -399,11 +399,11 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/ecommerce-product-photography",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/product-photos/styles/marketplace-listing/ecommerce-product-photography/SKILL.md",
+    "path": "skills/product-photos/styles/marketplace-listing/skills/ecommerce-product-photography/SKILL.md",
     "licence": "MIT",
-    "size_kb": 20
+    "size_kb": 79
   },
   {
     "capability": "product-photos",
@@ -413,9 +413,9 @@
     "fork": "deepdotspace/skill-xianyu110-ecommerce-image-skills",
     "upstream": "xianyu110/ecommerce-image-skills",
     "skill": "skills/model-try-on",
-    "commit": "9ab023f179454e77ff4ecc549f3a9c760e553c68",
+    "commit": "8d22c9cf24661f7c3cffb2123934676390a829b6",
     "status": "shipped",
-    "path": "skills/product-photos/styles/virtual-try-on/SKILL.md",
+    "path": "skills/product-photos/styles/virtual-try-on/skills/model-try-on/SKILL.md",
     "licence": "MIT",
     "size_kb": 13
   },
@@ -427,7 +427,7 @@
     "fork": "deepdotspace/skill-zyliu0-interior-vibing",
     "upstream": "zyliu0/interior-vibing",
     "skill": ".",
-    "commit": "1b069927ebd9c96f7b251f027b25c8306f2faa5b",
+    "commit": "09a1bbb7cc29e9683508c5c07dc2ad8a98b998e3",
     "status": "shipped",
     "path": "skills/product-photos/styles/room-redesign/SKILL.md",
     "licence": "MIT",
@@ -441,11 +441,11 @@
     "fork": "deepdotspace/skill-higgsfield-ai-skills",
     "upstream": "higgsfield-ai/skills",
     "skill": "higgsfield-youtube-thumbnail",
-    "commit": "e4cc22318584de8a0f4771140f996bd03a9c1992",
+    "commit": "fbebee1646368d4aaf3b82b3fb0b5dfa3e3a4df8",
     "status": "shipped",
-    "path": "skills/product-photos/styles/youtube-thumbnails/SKILL.md",
+    "path": "skills/product-photos/styles/youtube-thumbnails/higgsfield-youtube-thumbnail/SKILL.md",
     "licence": "MIT",
-    "size_kb": 34
+    "size_kb": 35
   },
   {
     "capability": "graphics",
@@ -455,9 +455,9 @@
     "fork": "deepdotspace/skill-jimliu-baoyu-skills",
     "upstream": "JimLiu/baoyu-skills",
     "skill": "skills/baoyu-infographic",
-    "commit": "ecc144877d2dc536259f21824b3ed664d9418a44",
+    "commit": "388742d567f1a374dfa50ea2d69cc5532cb14d2f",
     "status": "shipped",
-    "path": "skills/graphics/styles/infographic/baoyu-infographic/SKILL.md",
+    "path": "skills/graphics/styles/infographic/skills/baoyu-infographic/SKILL.md",
     "licence": "MIT",
     "size_kb": 440
   },
@@ -469,9 +469,9 @@
     "fork": "deepdotspace/skill-jimliu-baoyu-skills",
     "upstream": "JimLiu/baoyu-skills",
     "skill": "skills/baoyu-xhs-images",
-    "commit": "ecc144877d2dc536259f21824b3ed664d9418a44",
+    "commit": "388742d567f1a374dfa50ea2d69cc5532cb14d2f",
     "status": "shipped",
-    "path": "skills/graphics/styles/carousel/baoyu-xhs-images/SKILL.md",
+    "path": "skills/graphics/styles/carousel/skills/baoyu-xhs-images/SKILL.md",
     "licence": "MIT",
     "size_kb": 468
   },
@@ -483,11 +483,11 @@
     "fork": "deepdotspace/skill-hugohe3-ppt-master",
     "upstream": "hugohe3/ppt-master",
     "skill": "skills/ppt-master",
-    "commit": "15819f29773ecc5a580b5845d64a3a9641047944",
+    "commit": "6c44e638eb1dbd2eef770618ccea4de6a0e66105",
     "status": "shipped",
-    "path": "skills/graphics/styles/slide-deck/SKILL.md",
+    "path": "skills/graphics/styles/slide-deck/skills/ppt-master/SKILL.md",
     "licence": "MIT",
-    "size_kb": 11686
+    "size_kb": 36811
   },
   {
     "capability": "graphics",
@@ -497,9 +497,9 @@
     "fork": "deepdotspace/skill-jimliu-baoyu-skills",
     "upstream": "JimLiu/baoyu-skills",
     "skill": "skills/baoyu-comic",
-    "commit": "ecc144877d2dc536259f21824b3ed664d9418a44",
+    "commit": "388742d567f1a374dfa50ea2d69cc5532cb14d2f",
     "status": "shipped",
-    "path": "skills/graphics/styles/knowledge-comic/baoyu-comic/SKILL.md",
+    "path": "skills/graphics/styles/knowledge-comic/skills/baoyu-comic/SKILL.md",
     "licence": "MIT",
     "size_kb": 486
   },
@@ -511,11 +511,11 @@
     "fork": "deepdotspace/skill-higgsfield-ai-skills",
     "upstream": "higgsfield-ai/skills",
     "skill": "higgsfield-brandkit",
-    "commit": "e4cc22318584de8a0f4771140f996bd03a9c1992",
+    "commit": "fbebee1646368d4aaf3b82b3fb0b5dfa3e3a4df8",
     "status": "shipped",
-    "path": "skills/graphics/styles/brand-kit/SKILL.md",
+    "path": "skills/graphics/styles/brand-kit/higgsfield-brandkit/SKILL.md",
     "licence": "MIT",
-    "size_kb": 223
+    "size_kb": 225
   },
   {
     "capability": "websites",
@@ -525,11 +525,11 @@
     "fork": "deepdotspace/skill-oso95-scroll-world",
     "upstream": "oso95/scroll-world",
     "skill": "skills/scroll-world",
-    "commit": "17ea9f748d9347682fa81c437687696c6367c729",
+    "commit": "0747009dabf1715b0f1fcc72c8db55ef95456b35",
     "status": "shipped",
-    "path": "skills/websites/styles/cinematic-scroll/SKILL.md",
+    "path": "skills/websites/styles/cinematic-scroll/skills/scroll-world/SKILL.md",
     "licence": "MIT",
-    "size_kb": 100
+    "size_kb": 101
   },
   {
     "capability": "websites",
@@ -541,7 +541,7 @@
     "skill": "skills/nano-banana-parallax",
     "commit": "a45f40ac927a9a72c3506a62be727abbf164d8f1",
     "status": "shipped",
-    "path": "skills/websites/styles/parallax-story/SKILL.md",
+    "path": "skills/websites/styles/parallax-story/skills/nano-banana-parallax/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 99
   },
@@ -555,7 +555,7 @@
     "skill": "skills/exploded-view",
     "commit": "25068adb9fa7c4c49cd9a9366af7ba4972f70c93",
     "status": "shipped",
-    "path": "skills/websites/styles/3d-how-it-works/SKILL.md",
+    "path": "skills/websites/styles/3d-how-it-works/skills/exploded-view/SKILL.md",
     "licence": "MIT",
     "size_kb": 61
   },
@@ -567,9 +567,9 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/fal-redesign",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/websites/styles/redesign/SKILL.md",
+    "path": "skills/websites/styles/redesign/skills/fal-redesign/SKILL.md",
     "licence": "MIT",
     "size_kb": 166
   },
@@ -581,9 +581,9 @@
     "fork": "deepdotspace/skill-fal-ai-community-skills",
     "upstream": "fal-ai-community/skills",
     "skill": "skills/fal-regenerate-3d",
-    "commit": "90cf7bb3d60d7b12c45fe9f2e3bd3910f52ee128",
+    "commit": "adb62415ba9b48c3f89e450d825bd4fca6794cb4",
     "status": "shipped",
-    "path": "skills/websites/styles/character-select/fal-regenerate-3d/SKILL.md",
+    "path": "skills/websites/styles/character-select/skills/fal-regenerate-3d/SKILL.md",
     "licence": "MIT",
     "size_kb": 23
   },
@@ -611,7 +611,7 @@
     "skill": "skills/image-to-sculpt",
     "commit": "9bc6df781ada6ddfbb64f7d3de7c5b0c44cc1548",
     "status": "shipped",
-    "path": "skills/3d-and-games/styles/printable-model/SKILL.md",
+    "path": "skills/3d-and-games/styles/printable-model/skills/image-to-sculpt/SKILL.md",
     "licence": "MIT",
     "size_kb": 193
   },
@@ -639,7 +639,7 @@
     "skill": "skills/sprite-stacking",
     "commit": "ca8572677a06a837346324fac963b389487cd9c7",
     "status": "shipped",
-    "path": "skills/3d-and-games/styles/pixel-art/SKILL.md",
+    "path": "skills/3d-and-games/styles/pixel-art/skills/sprite-stacking/SKILL.md",
     "licence": "MIT",
     "size_kb": 377
   },
@@ -653,7 +653,7 @@
     "skill": "skills/threejs-3d-generator",
     "commit": "30b9bd394e94b1cb4b0fa065dfb528e009599859",
     "status": "shipped",
-    "path": "skills/3d-and-games/styles/browser-game/SKILL.md",
+    "path": "skills/3d-and-games/styles/browser-game/skills/threejs-3d-generator/SKILL.md",
     "licence": "MIT",
     "size_kb": 121
   },
@@ -665,11 +665,11 @@
     "fork": "deepdotspace/skill-apekshik-anyscene",
     "upstream": "apekshik/anyscene",
     "skill": ".",
-    "commit": "1582d2fd9ca90da69a8c5af184c544d5052a278b",
+    "commit": "110d3df4aad3268571e8ad1ed04db733f88e4e7f",
     "status": "shipped",
     "path": "skills/3d-and-games/styles/3d-scene/SKILL.md",
     "licence": "MIT",
-    "size_kb": 1667
+    "size_kb": 1668
   },
   {
     "capability": "leads",
@@ -679,9 +679,9 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-google-maps-leads",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/leads/styles/local-businesses/SKILL.md",
+    "path": "skills/leads/styles/local-businesses/skills/apify-google-maps-leads/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 44
   },
@@ -693,11 +693,11 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-buying-signal-detection",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/leads/styles/buying-signals/SKILL.md",
+    "path": "skills/leads/styles/buying-signals/skills/apify-buying-signal-detection/SKILL.md",
     "licence": "Apache-2.0",
-    "size_kb": 90
+    "size_kb": 92
   },
   {
     "capability": "leads",
@@ -707,9 +707,9 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-linkedin-company-employees",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/leads/styles/decision-makers/SKILL.md",
+    "path": "skills/leads/styles/decision-makers/skills/apify-linkedin-company-employees/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 21
   },
@@ -721,16 +721,11 @@
     "fork": "deepdotspace/skill-growthenginenowoslawski-coldoutboundskills",
     "upstream": "growthenginenowoslawski/coldoutboundskills",
     "skill": "skills/perfect-company-list",
-    "commit": "24446d0e17858b89be227d7b5ec528b895089be6",
+    "commit": "7b3de32d5294a79eb65f1a6ff66f91bed6162a7c",
     "status": "shipped",
-    "path": "skills/leads/styles/b2b-list/SKILL.md",
+    "path": "skills/leads/styles/b2b-list/skills/perfect-company-list/SKILL.md",
     "licence": "MIT",
-    "size_kb": 18,
-    "warnings": [
-      "SKILL.md links to ../list-expander/, which is not in the copy",
-      "SKILL.md links to ../list-builder/, which is not in the copy",
-      "SKILL.md links to ../icp-prompt-builder/, which is not in the copy"
-    ]
+    "size_kb": 27
   },
   {
     "capability": "leads",
@@ -740,11 +735,11 @@
     "fork": "deepdotspace/skill-growthenginenowoslawski-coldoutboundskills",
     "upstream": "growthenginenowoslawski/coldoutboundskills",
     "skill": "skills/competitor-engagers",
-    "commit": "24446d0e17858b89be227d7b5ec528b895089be6",
+    "commit": "7b3de32d5294a79eb65f1a6ff66f91bed6162a7c",
     "status": "shipped",
-    "path": "skills/leads/styles/competitors-audience/SKILL.md",
+    "path": "skills/leads/styles/competitors-audience/skills/competitor-engagers/SKILL.md",
     "licence": "MIT",
-    "size_kb": 12
+    "size_kb": 21
   },
   {
     "capability": "leads",
@@ -754,9 +749,9 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-influencer-brand-collabs",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/leads/styles/influencers/SKILL.md",
+    "path": "skills/leads/styles/influencers/skills/apify-influencer-brand-collabs/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 11
   },
@@ -772,7 +767,7 @@
     "status": "shipped",
     "path": "skills/search-ranking/styles/seo-audit/skills/seo-audit/SKILL.md",
     "licence": "MIT",
-    "size_kb": 2160
+    "size_kb": 3049
   },
   {
     "capability": "search-ranking",
@@ -782,11 +777,11 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-ai-search-visibility-tracker",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/search-ranking/styles/ai-search-visibility/SKILL.md",
+    "path": "skills/search-ranking/styles/ai-search-visibility/skills/apify-ai-search-visibility-tracker/SKILL.md",
     "licence": "Apache-2.0",
-    "size_kb": 83
+    "size_kb": 84
   },
   {
     "capability": "search-ranking",
@@ -798,7 +793,7 @@
     "skill": "seo/dataforseo-serp",
     "commit": "ca356316bbcdd241b6b26eda986ab4a66d9e0240",
     "status": "shipped",
-    "path": "skills/search-ranking/styles/keyword-research/SKILL.md",
+    "path": "skills/search-ranking/styles/keyword-research/seo/dataforseo-serp/SKILL.md",
     "licence": "MIT",
     "size_kb": 17
   },
@@ -810,11 +805,11 @@
     "fork": "deepdotspace/skill-mvanhorn-last30days-skill",
     "upstream": "mvanhorn/last30days-skill",
     "skill": "skills/last30days",
-    "commit": "360a74bbe9dfb68e1784a46b5f76341b05de8136",
+    "commit": "b94fd6a3b934e27193a5afb31ac5138cf3f9406a",
     "status": "shipped",
-    "path": "skills/research/styles/trend-report/SKILL.md",
+    "path": "skills/research/styles/trend-report/skills/last30days/SKILL.md",
     "licence": "MIT",
-    "size_kb": 5441
+    "size_kb": 5445
   },
   {
     "capability": "research",
@@ -824,9 +819,9 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-easy-competitive-intelligence",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/research/styles/competitor-intel/SKILL.md",
+    "path": "skills/research/styles/competitor-intel/skills/apify-easy-competitive-intelligence/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 33
   },
@@ -838,9 +833,9 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-ads-intelligence",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/research/styles/competitor-ads/SKILL.md",
+    "path": "skills/research/styles/competitor-ads/skills/apify-ads-intelligence/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 18
   },
@@ -854,9 +849,9 @@
     "skill": "skills/audience-research",
     "commit": "eb3330b0e890df617fcac1ae7d3875ef0e0ffb0b",
     "status": "shipped",
-    "path": "skills/research/styles/voice-of-customer/audience-research/SKILL.md",
+    "path": "skills/research/styles/voice-of-customer/skills/audience-research/SKILL.md",
     "licence": "MIT",
-    "size_kb": 132
+    "size_kb": 197
   },
   {
     "capability": "research",
@@ -866,9 +861,9 @@
     "fork": "deepdotspace/skill-apify-awesome-skills",
     "upstream": "apify/awesome-skills",
     "skill": "skills/apify-ecommerce",
-    "commit": "5e0ad25920c9bf1ab92c9ba3d72ec72f71f2af6c",
+    "commit": "2814c4263ece438ea1a52d2969f5896deeb340d2",
     "status": "shipped",
-    "path": "skills/research/styles/product-research/SKILL.md",
+    "path": "skills/research/styles/product-research/skills/apify-ecommerce/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 17
   },
@@ -882,7 +877,7 @@
     "skill": ".claude/skills/motion-graphics-music-video",
     "commit": "f1c608f5a6e9fbde2d89dd06fdb4b25146edb742",
     "status": "shipped",
-    "path": "skills/voice-and-music/styles/music-video/SKILL.md",
+    "path": "skills/voice-and-music/styles/music-video/.claude/skills/motion-graphics-music-video/SKILL.md",
     "licence": "MIT",
     "size_kb": 367
   },
@@ -896,7 +891,7 @@
     "skill": "skills/minimax-music-gen",
     "commit": "0a00c4d8ed4584d7428e00015555367fe4459afd",
     "status": "shipped",
-    "path": "skills/voice-and-music/styles/song/SKILL.md",
+    "path": "skills/voice-and-music/styles/song/skills/minimax-music-gen/SKILL.md",
     "licence": "MIT",
     "size_kb": 19
   },
@@ -908,9 +903,9 @@
     "fork": "deepdotspace/skill-sanjay3290-ai-skills",
     "upstream": "sanjay3290/ai-skills",
     "skill": "skills/elevenlabs",
-    "commit": "195960a3aace19eaf11dfdf907e46fe025d63622",
+    "commit": "2920b6b35827c8fbeffcf4b5c701aaa3e7e17826",
     "status": "shipped",
-    "path": "skills/voice-and-music/styles/podcast/SKILL.md",
+    "path": "skills/voice-and-music/styles/podcast/skills/elevenlabs/SKILL.md",
     "licence": "Apache-2.0",
     "size_kb": 26
   },
@@ -922,11 +917,11 @@
     "fork": "deepdotspace/skill-elevenlabs-skills",
     "upstream": "elevenlabs/skills",
     "skill": "text-to-speech",
-    "commit": "52d9be6a29d8de4c9453aa224700160e260fb970",
+    "commit": "2d31ca1430dba0df5a2c47cecb8757a23e8335e6",
     "status": "shipped",
-    "path": "skills/voice-and-music/styles/voiceover-and-sfx/SKILL.md",
+    "path": "skills/voice-and-music/styles/voiceover-and-sfx/text-to-speech/SKILL.md",
     "licence": "MIT",
-    "size_kb": 27
+    "size_kb": 35
   },
   {
     "capability": "voice-and-music",
@@ -936,9 +931,9 @@
     "fork": "deepdotspace/skill-elevenlabs-skills",
     "upstream": "elevenlabs/skills",
     "skill": "agents",
-    "commit": "52d9be6a29d8de4c9453aa224700160e260fb970",
+    "commit": "2d31ca1430dba0df5a2c47cecb8757a23e8335e6",
     "status": "shipped",
-    "path": "skills/voice-and-music/styles/voice-agent/SKILL.md",
+    "path": "skills/voice-and-music/styles/voice-agent/agents/SKILL.md",
     "licence": "MIT",
     "size_kb": 120
   }

@@ -100,8 +100,8 @@ Reuse before writing: a kit component, a props set or a scene template beats new
 ## Install modes
 
 - **Minimal** (skills only): strategy, hook, script, storyboard, style prompts. No rendering.
-- **Standard**: Minimal + build and render, stills QA, SFX and bed audio, the full mp4. With the DeepSpace CLI logged in, the reel is narrated by ElevenLabs with word-timed captions (`papercut-voice` path A); without it, a placeholder voice (silent, or macOS `say`) via `library/tools/placeholder_vo.py`.
-- **Full**: Standard + the free local Qwen3-TTS voiceover and an ASR backend.
+- **Standard**: Minimal + build and render with a placeholder voice (silent, or macOS `say`) via `library/tools/placeholder_vo.py`, stills QA, SFX and bed audio, the full mp4.
+- **Full**: Standard + local Qwen3-TTS voiceover and word-timed captions from real audio.
 
 Probe (read-only):
 
@@ -113,7 +113,7 @@ node -v; ffmpeg -version | head -1
 deepspace auth whoami
 ```
 
-The first three lines passing means Standard. The `qwen_tts` import passing as well means Full. `deepspace auth whoami` passing means the ElevenLabs voice and generated art are available at any level from Standard up. If a stage needs more than the install provides, say so in one line, run `./install.sh --doctor` from the repo root, and hand over to `papercut-setup` instead of improvising. Find the root with `readlink` on the installed skill folder (under `.claude/skills`, `.agents/skills`, `.config/opencode/skills` or another harness's skills folder), or `PAPERCUT_HOME` in the config file.
+The first three lines passing means Standard. The `qwen_tts` import passing as well means Full. `deepspace auth whoami` passing means the ElevenLabs voice (`papercut-voice` path D) and generated art are available at any level from Standard up. If a stage needs more than the install provides, say so in one line, run `./install.sh --doctor` from the repo root, and hand over to `papercut-setup` instead of improvising. Find the root (the folder holding `install.sh`) two levels above this SKILL.md, as in the DeepSpace skills pack, or with `readlink` on the installed skill folder (under `.claude/skills`, `.agents/skills`, `.config/opencode/skills` or another harness's skills folder), or `PAPERCUT_HOME` in the config file.
 
 ## Rules across stages
 

@@ -21,10 +21,14 @@ def fal(model_id, inp, max_cost_usd, timeout_s=600):
     deadline = time.time() + timeout_s
     while time.time() < deadline:
         time.sleep(4)
-        d = call('fal/get-result', {'request_id': rid})
+        # A failed or unreadable poll (a passing network or fal error) counts as still pending until the deadline.
+        r = subprocess.run(['deepspace', 'integrations', 'invoke', 'fal/get-result', '--json', '-y', '-f', '-'],
+                           input=json.dumps({'request_id': rid}), capture_output=True, text=True)
+        try: d = json.loads(r.stdout).get('data') or {}
+        except ValueError: continue
         if d.get('status') == 'COMPLETED': return d
         if d.get('status') in ('FAILED', 'ERROR', 'CANCELLED'): raise SystemExit(f'{model_id} {d["status"]} (request_id {rid}): {json.dumps(d)[:800]}')
-    raise SystemExit(f'{model_id} still not finished after {timeout_s} s; do not resubmit, check it later with: '
+    raise SystemExit(f'{model_id} still not finished after {timeout_s} s; it may still be running, so do not resubmit. Check it later with: '
                      f'deepspace integrations invoke fal/get-result --json -y -d \'{{"request_id":"{rid}"}}\'')
 
 def download(url, path):

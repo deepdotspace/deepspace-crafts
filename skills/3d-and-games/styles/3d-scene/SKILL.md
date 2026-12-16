@@ -24,6 +24,11 @@ deepspace auth login
 Every image and image→3D call in `generate/` runs on fal through DeepSpace and is billed to the user's DeepSpace
 account at fal's cost, so no fal key is needed.
 
+**Get the spend approved before any paid call.** Tell the user the estimate (about $1.65 per generated prop, so about
+$150 for a ~90-prop scene; see "Budget and time") and that it also needs Blender and a GPU, then wait for their go.
+Then set `ANYSCENE_BUDGET_USD` to the approved total: `generate/fal.mjs` stops once `generate/spend.jsonl` (every
+scene so far) would pass it, and the default is $20. Ask again before going past it.
+
 ## Requirements
 
 | Tool | Notes |
@@ -100,6 +105,8 @@ Give every generated prop:
 - `h`: its real height in metres;
 - `dims`: for boxy things, because generators invent depth (fridges, ticket machines, ranges);
 - a prompt describing one object, its condition and its materials. **No brand names.**
+
+**Gate:** the user approves the cost of this manifest (generated props × ~$1.65) before step 4, and `ANYSCENE_BUDGET_USD` covers it.
 
 ### 4. References → 3D, both models
 

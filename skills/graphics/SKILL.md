@@ -28,14 +28,18 @@ Every model and data call runs through DeepSpace (`deepspace integrations invoke
 
 | Style | Looks like | Read next | Example prompt |
 |---|---|---|---|
-| Infographic | One dense, beautiful page | [styles/infographic/baoyu-infographic/SKILL.md](styles/infographic/baoyu-infographic/SKILL.md) | Turn this article into a one-page infographic. |
-| Carousel | 10 swipeable cards | [styles/carousel/baoyu-xhs-images/SKILL.md](styles/carousel/baoyu-xhs-images/SKILL.md) | Turn this blog post into a 10-card Instagram carousel. |
-| Slide deck | A designed presentation | [styles/slide-deck/SKILL.md](styles/slide-deck/SKILL.md) | Turn these notes into a 12-slide designed pitch deck. |
-| Knowledge comic | Explain it as a comic | [styles/knowledge-comic/baoyu-comic/SKILL.md](styles/knowledge-comic/baoyu-comic/SKILL.md) | Explain how vaccines work as a four-page comic. |
-| Brand kit | Logo, palette, mock-ups | [styles/brand-kit/SKILL.md](styles/brand-kit/SKILL.md) | Design a brand kit for my coffee shop: logo, palette, type and mock-ups. |
+| Infographic | One dense, beautiful page | [styles/infographic/skills/baoyu-infographic/SKILL.md](styles/infographic/skills/baoyu-infographic/SKILL.md) | Turn this article into a one-page infographic. |
+| Carousel | 10 swipeable cards | [styles/carousel/skills/baoyu-xhs-images/SKILL.md](styles/carousel/skills/baoyu-xhs-images/SKILL.md) | Turn this blog post into a 10-card Instagram carousel. |
+| Slide deck | A designed presentation | [styles/slide-deck/skills/ppt-master/SKILL.md](styles/slide-deck/skills/ppt-master/SKILL.md) | Turn these notes into a 12-slide designed pitch deck. |
+| Knowledge comic | Explain it as a comic | [styles/knowledge-comic/skills/baoyu-comic/SKILL.md](styles/knowledge-comic/skills/baoyu-comic/SKILL.md) | Explain how vaccines work as a four-page comic. |
+| Brand kit | Logo, palette, mock-ups | [styles/brand-kit/higgsfield-brandkit/SKILL.md](styles/brand-kit/higgsfield-brandkit/SKILL.md) | Design a brand kit for my coffee shop: logo, palette, type and mock-ups. |
 
 ## How to use a style
 
 If the user named a style, use it. Otherwise pick the closest one to their request, or offer these styles and let them choose. Then read that style's SKILL.md and follow it exactly.
 
-Each style is an author's skill copied into `styles/<style>/`. Paths in its files are relative to the file they appear in. Where a style mentions `${CLAUDE_SKILL_DIR}`, use the folder holding that style's SKILL.md; where it mentions `${CLAUDE_PLUGIN_ROOT}` or the repo root, use `styles/<style>/`. Each style folder keeps its author's LICENSE.
+Each style is an author's skill copied into `styles/<style>/` in its repo's own layout, keeping only the files the style needs. So `styles/<style>/` is the repo root: paths from the repo root, paths under `${CLAUDE_PLUGIN_ROOT}`, and relative paths (from the file they appear in) all resolve inside it. `${CLAUDE_SKILL_DIR}` is the folder holding the SKILL.md you are following.
+
+Some styles hand work to another skill by name, such as `product-shots-image-gen` or `Skill("product-shots-image-gen", ...)`. Those skills are not installed on their own: they are folders in the same style, here `styles/studio-photoshoot/skills/product-shots-image-gen/`. Read that folder's SKILL.md and follow it. If the style has no folder for a named skill, that step is optional, so carry on without it.
+
+Each style folder keeps its author's LICENSE, and a style under Apache-2.0 also has a CHANGES.md listing the files DeepSpace modified.

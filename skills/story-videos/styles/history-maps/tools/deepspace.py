@@ -39,7 +39,8 @@ def invoke(target, body, timeout_ms=300000):
     try:
         return json.loads(r.stdout)
     except json.JSONDecodeError:
-        sys.exit(f"{target} failed:\n{r.stdout[-800:]}\n{r.stderr[-800:]}")
+        # Not JSON (the CLI crashed or timed out): report it as a failed call; callers decide what that means.
+        return {"ok": False, "error": f"{target} gave no JSON: {r.stdout[-800:]} {r.stderr[-800:]}"}
 
 
 def _rate_limited(resp):
@@ -51,7 +52,8 @@ def run_fal(model, inp, max_usd, timeout=900, log=print):
     hold; the run is charged fal's actual cost, returned as result["cost"] (can be None).
     A submit is retried only when the platform refused it for rate limiting; any other
     error, a timeout or a lost connection is raised with the request id, never resubmitted,
-    so a job that is already running is not paid for twice."""
+    so a job that is already running is not paid for twice. A failed or unreadable poll (a
+    passing network or fal error) counts as still pending until the timeout."""
     for attempt in range(20):
         job = invoke("fal/run-model", {"model_id": model, "input": inp, "maxCostUsd": max_usd})
         if job.get("ok"):
@@ -65,19 +67,23 @@ def run_fal(model, inp, max_usd, timeout=900, log=print):
     jid = job["data"]["jobId"]
     log(f"  queued {model}: {jid}")
     t0 = time.time()
+    last_error = ""
     while True:
         if time.time() - t0 > timeout:
-            raise RuntimeError(f"timeout after {int(timeout)}s (re-poll fal/get-result request_id={jid})")
+            raise RuntimeError(f"fal run {jid} not finished after {int(timeout)}s"
+                               f"{' (last poll error: ' + last_error + ')' if last_error else ''}; it may still be running, "
+                               f"so do not resubmit. Re-poll fal/get-result with request_id={jid}")
         time.sleep(6)
         r = invoke("fal/get-result", {"request_id": jid})
-        if _rate_limited(r):
+        if not r.get("ok", True):
+            last_error = json.dumps(r)[:400]
             continue
         d = r.get("data") or {}
         if d.get("status") == "COMPLETED":
             out = d.get("output") or d.get("result") or {}
             cost = d.get("costUsd")
             return {"request_id": jid, "output": out, "cost": cost, "raw": d}
-        if not r.get("ok", True) or d.get("status") in ("FAILED", "ERROR", "CANCELLED"):
+        if d.get("status") in ("FAILED", "ERROR", "CANCELLED"):
             raise RuntimeError(f"fal run {jid} failed: {json.dumps(r)[:800]}")
 
 

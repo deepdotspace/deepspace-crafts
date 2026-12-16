@@ -14,7 +14,6 @@ It rewrites skills/ and styles.json completely, so never edit those by hand.
 import argparse
 import io
 import json
-import os
 import posixpath
 import re
 import shutil
@@ -26,6 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MAX_STYLE_MB = 60
 ADAPTED_MARK = "deepspace auth whoami"
+PUBLIC_FORK = "deepdotspace/skill-supercmohq-supercmo-skills"
 LICENCE_FILE = re.compile(r"^(LICEN[CS]E|COPYING|NOTICE|THIRD_PARTY)[^/]*$|^LICENSES$", re.I)
 
 BEFORE_YOU_START = """## Before you start
@@ -51,7 +51,11 @@ HOW_TO_READ = """## How to use a style
 
 If the user named a style, use it. Otherwise pick the closest one to their request, or offer these styles and let them choose. Then read that style's SKILL.md and follow it exactly.
 
-Each style is an author's skill copied into `styles/<style>/`. Paths in its files are relative to the file they appear in. Where a style mentions `${CLAUDE_SKILL_DIR}`, use the folder holding that style's SKILL.md; where it mentions `${CLAUDE_PLUGIN_ROOT}` or the repo root, use `styles/<style>/`. Each style folder keeps its author's LICENSE."""
+Each style is an author's skill copied into `styles/<style>/` in its repo's own layout, keeping only the files the style needs. So `styles/<style>/` is the repo root: paths from the repo root, paths under `${CLAUDE_PLUGIN_ROOT}`, and relative paths (from the file they appear in) all resolve inside it. `${CLAUDE_SKILL_DIR}` is the folder holding the SKILL.md you are following.
+
+Some styles hand work to another skill by name, such as `product-shots-image-gen` or `Skill("product-shots-image-gen", ...)`. Those skills are not installed on their own: they are folders in the same style, here `styles/studio-photoshoot/skills/product-shots-image-gen/`. Read that folder's SKILL.md and follow it. If the style has no folder for a named skill, that step is optional, so carry on without it.
+
+Each style folder keeps its author's LICENSE, and a style under Apache-2.0 also has a CHANGES.md listing the files DeepSpace modified."""
 
 
 def git(repo, *args, binary=False):
@@ -102,6 +106,11 @@ class Fork:
     def files_under(self, p):
         return [f for f in self.sizes if f == p or f.startswith(p + "/")]
 
+    def changed_since_upstream(self, paths):
+        """Files under paths that differ from the upstream commit this fork branched from."""
+        out = git(self.path, "diff", "--name-only", "--diff-filter=d", "upstream/HEAD...HEAD", "--", *paths)
+        return out.split()
+
     def show(self, p):
         return git(self.path, "show", f"HEAD:{p}")
 
@@ -137,7 +146,8 @@ def build_style(style, slug, src, cap_dir, forks, manifest, library):
     entry["commit"] = fork.commit
 
     skill = pick["skill"].strip("/")
-    skill_md = "SKILL.md" if skill == "." else f"{skill}/SKILL.md"
+    entry_name = pick.get("entry", "SKILL.md")
+    skill_md = entry_name if skill == "." else f"{skill}/{entry_name}"
     if skill_md not in fork.sizes:
         return skip(f"{skill_md} does not exist at {fork.commit[:7]}")
     if ADAPTED_MARK not in fork.show(skill_md):
@@ -155,56 +165,110 @@ def build_style(style, slug, src, cap_dir, forks, manifest, library):
     if size > MAX_STYLE_MB * 1e6:
         return skip(f"too large: {size / 1e6:.0f} MB of files (limit {MAX_STYLE_MB} MB); the fork needs to fetch its media on demand")
 
-    # The style folder mirrors the fork from the deepest folder holding every copied
-    # path, so relative links between the skill and its companions keep working.
-    base = posixpath.commonpath([p if p in fork.dirs else posixpath.dirname(p) for p in paths])
+    # The style folder is a sparse copy of the fork: the fork's own layout, holding only
+    # the copied paths and its licence files. So repo-root paths, relative links and
+    # ${CLAUDE_PLUGIN_ROOT} resolve inside the style folder exactly as in the fork.
     dest = cap_dir / "styles" / slug
-    tmp = cap_dir / "styles" / f".{slug}.tmp"
-    shutil.rmtree(tmp, ignore_errors=True)
-    fork.extract(paths, tmp)
-    shutil.move(str(tmp / base) if base else str(tmp), str(dest))
-    shutil.rmtree(tmp, ignore_errors=True)
+    fork.extract(sorted(set(paths) | set(fork.licences)), dest)
     for e in excludes:
-        target = dest / posixpath.relpath(e, base or ".")
+        target = dest / e
         if target.is_dir():
             shutil.rmtree(target)
         elif target.exists():
             target.unlink()
-    missing_licence = [n for n in fork.licences if not (dest / n).exists()]
-    if missing_licence:
-        tmp.mkdir(parents=True)
-        fork.extract(missing_licence, tmp)
-        for n in missing_licence:
-            shutil.move(str(tmp / n), str(dest / n))
-        shutil.rmtree(tmp)
 
     lic = next((n for n in fork.licences if n.upper().startswith("LICEN") and n in fork.sizes), None)
-    entry_md = posixpath.normpath(posixpath.join("styles", slug, posixpath.relpath(skill_md, base or ".")))
+    licence = licence_name(fork.show(lic)) if lic else "none found"
+    if licence == "Apache-2.0":
+        write_changes(dest, sorted(f for f in fork.changed_since_upstream(paths) if f in files), entry["upstream"])
+    entry_md = f"styles/{slug}/{skill_md}"
     warnings = []
     if not fork.pushed:
         warnings.append(f"HEAD {fork.commit[:7]} is not pushed to the fork's origin")
     if not fork.licences:
         warnings.append("the fork has no LICENSE file")
-    warnings += broken_links(cap_dir / entry_md)
+    warnings += missing_references(dest, fork, files, pick.get("not_needed", []))
     return {
         **entry,
         "status": "shipped",
         "path": f"skills/{cap_dir.name}/{entry_md}",
-        "licence": licence_name(fork.show(lic)) if lic else "none found",
+        "licence": licence,
         "size_kb": round(size / 1024),
         **({"warnings": warnings} if warnings else {}),
     }
 
 
-def broken_links(skill_md):
-    """Relative markdown links in a style's SKILL.md that point at nothing."""
+def write_changes(dest, changed, upstream):
+    """Apache-2.0 section 4(b): say which files we modified."""
+    lines = [
+        "# Changes from upstream",
+        "",
+        f"This style is copied from {upstream} (Apache-2.0). The files below were modified or added by DeepSpace "
+        "to call the DeepSpace CLI (`deepspace integrations invoke`) instead of provider APIs. "
+        "Paths are relative to this folder.",
+        "",
+        *[f"- `{f}`" for f in changed],
+    ]
+    (dest / "CHANGES.md").write_text("\n".join(lines) + "\n")
+
+
+TEXT_SUFFIXES = {".md", ".py", ".sh", ".mjs", ".cjs", ".js", ".ts", ".json", ".toml", ".txt", ".yaml", ".yml", ""}
+MD_LINK = re.compile(r"\]\(([^)\s#]+)")
+PATH_REF = re.compile(
+    r"\$\{?CLAUDE_(?:SKILL_DIR|PLUGIN_ROOT)\}?/[^\s`'\"),;|]+"
+    r"|(?<![\w/.:$~-])(?:\.{1,2}/)*[\w.-]+(?:/[\w.-]+)+\.(?:py|sh|mjs|cjs|js|ts)\b"
+)
+PRIVATE_REPO = re.compile(r"deepdotspace/skill-[\w.-]*\w")
+
+
+def missing_references(dest, fork, files, not_needed):
+    """What a style's docs send the agent to that the fork has but the copy lacks: paths,
+    and sibling skills named in backticks or Skill("..."). Also any private deepdotspace/skill-* repo."""
+    def wanted(p):
+        return not any(p == n or p.startswith(n + "/") for n in not_needed)
+
+    skill_dirs = sorted({posixpath.dirname(f) for f in files if posixpath.basename(f) == "SKILL.md"}, key=len, reverse=True)
+    shipped = {posixpath.basename(d) for d in skill_dirs}
+    left_out = {}
+    for f in fork.sizes:
+        d = posixpath.dirname(f)
+        name = posixpath.basename(d)
+        if posixpath.basename(f) == "SKILL.md" and name not in shipped and not (dest / d).exists() and wanted(d):
+            left_out.setdefault(name, d)
+    skill_name = re.compile(r"(?:`|Skill\(\")(" + "|".join(map(re.escape, left_out)) + r")(?:`|\")") if left_out else None
     out = []
-    for target in re.findall(r"\]\(([^)\s#]+)", skill_md.read_text(errors="replace")):
-        if re.match(r"^[a-z]+:", target) or target.startswith("/") or not re.search(r"[./]", target):
+    for path in sorted(dest.rglob("*")):
+        if not path.is_file() or path.suffix not in TEXT_SUFFIXES or path.stat().st_size > 2_000_000:
             continue
-        if not (skill_md.parent / target).exists():
-            out.append(f"SKILL.md links to {target}, which is not in the copy")
+        rel = path.relative_to(dest).as_posix()
+        text = path.read_text(errors="replace")
+        for repo in sorted(set(PRIVATE_REPO.findall(text)) - {PUBLIC_FORK}):
+            out.append(f"{rel} mentions the private repo {repo}")
+        if path.suffix != ".md":
+            continue
+        here = posixpath.dirname(rel)
+        owner = next((d for d in skill_dirs if here == d or here.startswith(d + "/")), "")
+        for ref in sorted(set(MD_LINK.findall(text)) | set(PATH_REF.findall(text))):
+            if re.match(r"^[a-z]+:", ref) or ref.startswith("/") or re.search(r"[<>{}*]", ref.split("}", 1)[-1]):
+                continue
+            var, _, rest = ref.partition("/") if ref.startswith("$") else ("", "", ref)
+            roots = [owner] if "SKILL_DIR" in var else [""] if var else [here, owner, ""]
+            candidates = {posixpath.normpath(posixpath.join(r, rest.rstrip("."))) for r in roots}
+            candidates = {c for c in candidates if not c.startswith("..")}
+            if not any((dest / c).exists() for c in candidates) and any(fork.exists(c) and wanted(c) for c in candidates):
+                out.append(f"{rel} refers to {ref}, which is in the fork but not in the copy")
+        for name in sorted(set(skill_name.findall(text))) if skill_name else []:
+            out.append(f"{rel} sends the agent to the {name} skill ({left_out[name]}), which is not in the copy")
     return out
+
+
+def clear(path):
+    """Delete a folder. macOS can drop a .DS_Store into it mid-delete, so retry before failing."""
+    for _ in range(5):
+        shutil.rmtree(path, ignore_errors=True)
+        if not path.exists():
+            return
+    shutil.rmtree(path)
 
 
 def router(cap, shipped):
@@ -239,7 +303,7 @@ def main():
     manifest = {f["fork"]: f for f in json.loads((library / "forks" / "manifest.json").read_text())}
 
     skills_dir = ROOT / "skills"
-    shutil.rmtree(skills_dir, ignore_errors=True)
+    clear(skills_dir)
     forks, records = {}, []
     for cap in caps:
         cap_dir = skills_dir / cap["id"]

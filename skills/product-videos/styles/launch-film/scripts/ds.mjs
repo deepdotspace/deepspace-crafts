@@ -2,7 +2,7 @@
 // scripts/ds.mjs : paid pictures, moving shots, voice, sound and music through the DeepSpace CLI (references/deepspace.md).
 // Usage:
 //   node ds.mjs price <model_id>                                  runnable + fal's price unit, read live before asking
-//   node ds.mjs run <model_id> <input.json | '{...}'> <out-file> [maxCostUsd=3]
+//   node ds.mjs run <model_id> <input.json | '{...}'> <out-file> [maxCostUsd=5]
 //                                                                 submit, wait (DS_WAIT_MIN, default 20 minutes), download the first picture/clip/sound; prints {file,url,jobId[,costUsd]}
 //   node ds.mjs speech <text.txt | "text"> <out.mp3> [voice_id] [model_id]   ElevenLabs voice, decoded to a file
 // Needs `deepspace` on PATH and `deepspace auth login` done once. Usage is billed to the DeepSpace account.
@@ -38,7 +38,8 @@ async function run(model, input, out, maxCostUsd) {
   for (;;) {
     await sleep(6000);
     const r = invoke('fal/get-result', { request_id: id });
-    if (r.ok === false && busy(r)) { if (Date.now() > deadline) break; continue; }
+    // a failed or unreadable status check (busy, a passing network or fal error) means still pending, not failed
+    if (r.ok === false) { if (Date.now() > deadline) break; continue; }
     const d = r.data || {};
     if (/COMPLETED/i.test(d.status || '') || d.output || d.result) {
       const o = d.output || d.result || {};
@@ -49,7 +50,7 @@ async function run(model, input, out, maxCostUsd) {
       fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
       return { file: out, url, costUsd: d.costUsd, jobId: id };
     }
-    if (/FAIL|ERROR|CANCEL/i.test(d.status || '') || (r.ok === false && !busy(r))) throw new Error(JSON.stringify(r).slice(0, 800));
+    if (/FAIL|ERROR|CANCEL/i.test(d.status || '')) throw new Error(JSON.stringify(r).slice(0, 800));
     if (Date.now() > deadline) break;
   }
   // the job keeps running if we stop waiting: never submit it again, collect it with its jobId
@@ -65,7 +66,7 @@ try {
     console.log(JSON.stringify({ model: a, runnable: m.runnable, pricing: m.pricing }));
   } else if (cmd === 'run') {
     const input = fs.existsSync(b) ? JSON.parse(fs.readFileSync(b, 'utf8')) : JSON.parse(b);
-    console.log(JSON.stringify(await run(a, input, c, Number(d || 3))));
+    console.log(JSON.stringify(await run(a, input, c, Number(d || 5))));
   } else if (cmd === 'speech') {
     const text = fs.existsSync(a) ? fs.readFileSync(a, 'utf8').trim() : a;
     const body = { text, ...(c ? { voice_id: c } : {}), ...(d ? { model_id: d } : {}) };

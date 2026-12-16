@@ -30,14 +30,18 @@ The finished site can be published with `npm create deepspace` and `deepspace de
 
 | Style | Looks like | Read next | Example prompt |
 |---|---|---|---|
-| Cinematic scroll | The camera moves as you scroll | [styles/cinematic-scroll/SKILL.md](styles/cinematic-scroll/SKILL.md) | Build a cinematic scroll landing page for my coffee brand. |
-| Parallax story | Layers part as you scroll | [styles/parallax-story/SKILL.md](styles/parallax-story/SKILL.md) | Build a parallax story page that tells our founding story as you scroll. |
-| 3D how-it-works | Explode the product in 3D | [styles/3d-how-it-works/SKILL.md](styles/3d-how-it-works/SKILL.md) | Build a page where our product explodes into parts in 3D as you scroll. |
-| Redesign | Your site, rebuilt | [styles/redesign/SKILL.md](styles/redesign/SKILL.md) | Redesign mybrand.com so it looks premium, and keep all the content. |
-| Character select | Pick a hero, game style | [styles/character-select/fal-regenerate-3d/SKILL.md](styles/character-select/fal-regenerate-3d/SKILL.md) | Build a game-style character select page for our team. |
+| Cinematic scroll | The camera moves as you scroll | [styles/cinematic-scroll/skills/scroll-world/SKILL.md](styles/cinematic-scroll/skills/scroll-world/SKILL.md) | Build a cinematic scroll landing page for my coffee brand. |
+| Parallax story | Layers part as you scroll | [styles/parallax-story/skills/nano-banana-parallax/SKILL.md](styles/parallax-story/skills/nano-banana-parallax/SKILL.md) | Build a parallax story page that tells our founding story as you scroll. |
+| 3D how-it-works | Explode the product in 3D | [styles/3d-how-it-works/skills/exploded-view/SKILL.md](styles/3d-how-it-works/skills/exploded-view/SKILL.md) | Build a page where our product explodes into parts in 3D as you scroll. |
+| Redesign | Your site, rebuilt | [styles/redesign/skills/fal-redesign/SKILL.md](styles/redesign/skills/fal-redesign/SKILL.md) | Redesign mybrand.com so it looks premium, and keep all the content. |
+| Character select | Pick a hero, game style | [styles/character-select/skills/fal-regenerate-3d/SKILL.md](styles/character-select/skills/fal-regenerate-3d/SKILL.md) | Build a game-style character select page for our team. |
 
 ## How to use a style
 
 If the user named a style, use it. Otherwise pick the closest one to their request, or offer these styles and let them choose. Then read that style's SKILL.md and follow it exactly.
 
-Each style is an author's skill copied into `styles/<style>/`. Paths in its files are relative to the file they appear in. Where a style mentions `${CLAUDE_SKILL_DIR}`, use the folder holding that style's SKILL.md; where it mentions `${CLAUDE_PLUGIN_ROOT}` or the repo root, use `styles/<style>/`. Each style folder keeps its author's LICENSE.
+Each style is an author's skill copied into `styles/<style>/` in its repo's own layout, keeping only the files the style needs. So `styles/<style>/` is the repo root: paths from the repo root, paths under `${CLAUDE_PLUGIN_ROOT}`, and relative paths (from the file they appear in) all resolve inside it. `${CLAUDE_SKILL_DIR}` is the folder holding the SKILL.md you are following.
+
+Some styles hand work to another skill by name, such as `product-shots-image-gen` or `Skill("product-shots-image-gen", ...)`. Those skills are not installed on their own: they are folders in the same style, here `styles/studio-photoshoot/skills/product-shots-image-gen/`. Read that folder's SKILL.md and follow it. If the style has no folder for a named skill, that step is optional, so carry on without it.
+
+Each style folder keeps its author's LICENSE, and a style under Apache-2.0 also has a CHANGES.md listing the files DeepSpace modified.

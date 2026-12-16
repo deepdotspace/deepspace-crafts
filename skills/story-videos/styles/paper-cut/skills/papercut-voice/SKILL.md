@@ -1,6 +1,6 @@
 ---
 name: papercut-voice
-description: Voice a papercut reel and time it to the picture. Four paths, ElevenLabs through DeepSpace (default), local Qwen3-TTS, your own recording or another TTS, or a placeholder voice. Covers delivery rules, voice.json, captions and scene timing. Use for "set up the voice", "re-voice this", "time the script".
+description: Voice a papercut reel and time it to the picture. Four paths, local Qwen3-TTS, your own recording or another TTS, a placeholder voice, or ElevenLabs through DeepSpace (the default). Covers delivery rules, voice.json, captions and scene timing. Use for "set up the voice", "re-voice this", "time the script".
 ---
 
 # Papercut voice
@@ -9,7 +9,7 @@ Every later stage needs two things in the narration folder: `voice/final_narrato
 
 ## Before you start
 
-Path A runs ElevenLabs through DeepSpace and is billed to the user's DeepSpace account at the provider's cost (about $0.03 for a 90-word reel), so no ElevenLabs key is needed. Check the CLI once:
+Path D runs ElevenLabs through DeepSpace and is billed to the user's DeepSpace account at the provider's cost (about $0.03 for a 90-word reel), so no ElevenLabs key is needed. Check the CLI once:
 
 ```
 deepspace auth whoami
@@ -32,34 +32,18 @@ deepspace auth login
 
 - Library: `$PAPERCUT_LIB`, else the `PAPERCUT_LIB=` line in `~/.config/papercut-explainer/config.env`, else ask once. Export it, and `. "$PAPERCUT_LIB/env.sh"` loads `ASR_PY`, `QWEN_TTS_PY` and the other config values into the shell.
 - A scaffolded project (`papercut-build`, step 1) with `narration/script.json` and `papercut/episode.json` holding `scenes`. `new_episode.sh` copies `build_timing.py` into `narration/`.
-- If the user already has a TTS installed, use it as it is and don't rebuild it (path C, or B if it is Qwen3-TTS). Ask once which one and where it runs. Otherwise default to path A when `deepspace auth whoami` passes, and say what each path needs:
+- If the user already has a TTS installed, use it as it is and don't rebuild it (path B, or A if it is Qwen3-TTS). Ask once which one and where it runs. Otherwise ask which path, and say what it needs. Recommend path D when `deepspace auth whoami` passes: it needs no model download or ASR.
 
 | Path | Needs | Install mode |
 |---|---|---|
-| A. ElevenLabs through DeepSpace | the DeepSpace CLI logged in, ffmpeg | Standard |
-| B. Local Qwen3-TTS | the voice venv from `library/voice/setup_tts.sh` (model download 2.3-4.2 GB) | Full |
-| C. Your own recording or another TTS | an ASR backend (mlx-whisper or faster-whisper) and librosa + numpy for the pitch pass, in the Python that `ASR_PY` and `QWEN_TTS_PY` name | Full, or those packages by hand |
-| D. Placeholder | ffmpeg; macOS for `--say` | Standard |
+| A. Local Qwen3-TTS | the voice venv from `library/voice/setup_tts.sh` (model download 2.3-4.2 GB) | Full |
+| B. Your own recording or another TTS | an ASR backend (mlx-whisper or faster-whisper) and librosa + numpy for the pitch pass, in the Python that `ASR_PY` and `QWEN_TTS_PY` name | Full, or those packages by hand |
+| C. Placeholder | ffmpeg; macOS for `--say` | Standard |
+| D. ElevenLabs through DeepSpace | the DeepSpace CLI logged in, ffmpeg | Standard |
 
-If the path needs more than the install has, run `./install.sh --doctor` and hand over to `papercut-setup`. Paths B and C need ASR: without it, `build_timing.py` only estimates 2.75 words a second, so captions drift against real audio.
+If the path needs more than the install has, run `./install.sh --doctor` and hand over to `papercut-setup`. Without ASR, `build_timing.py` only estimates 2.75 words a second, so captions drift against real audio.
 
-## Path A: ElevenLabs through DeepSpace
-
-From the series folder:
-
-```
-cp $PAPERCUT_LIB/voice/voice.example.json voice/voice.json     # once per series; edit the "elevenlabs" block
-python3 $PAPERCUT_LIB/voice/deepspace_voice.py voice/voice.json episodes/NN-slug/narration
-```
-
-- One `elevenlabs/generate-speech-with-timestamps` call per script line. Word timings come from ElevenLabs' character alignment, so no ASR is needed. Each line is cut to its speech, high-passed and normalised to -16 LUFS at 48 kHz mono, and the script writes `voice/final_narrator/`, `voice/chosen_narrator.json`, `voice/asr_narrator_final.json` and `timing_narrator.js`, the same files `finalize.sh` writes.
-- `voice.json` `elevenlabs`: `voice_id` (default `6WwXjDDEMyNmFG95zycZ`, Eldrin, a crisp British baritone), `model_id` (`eleven_v4_turbo`, the cheapest), `voice_settings` (`stability`, `similarity_boost`, `style`). List voices with `deepspace integrations invoke elevenlabs/list-voices --json -y`. If a call prints a retirement warning, switch to the voice it names.
-- A line's `tts` field is spoken instead of `text`, and captions keep `text` (for example `"text": "342 chests"`, `"tts": "three hundred and forty-two chests"`).
-- Re-voice single lines with `ONLY=l3_name,l5_peak`; the other lines keep their files. Listen to the first lines before voicing the rest.
-- ElevenLabs reads at about 2.3-2.6 words a second, slower than the 3.5-4 target, and its `speed` setting has no effect through DeepSpace. Shorten lines instead (see the delivery rules).
-- Emphasis: ElevenLabs takes no `instruct`. Put the stress into punctuation and word order (a short sentence for the key word, a colon before the number).
-
-## Path B: local Qwen3-TTS
+## Path A: local Qwen3-TTS
 
 From the series folder:
 
@@ -73,9 +57,9 @@ $PAPERCUT_LIB/voice/finalize.sh voice/voice.json episodes/NN-slug/narration epis
 - A script line can carry `tts` (respelled text for pronunciation; captions keep `text`) and its own `instruct`. `num.json` maps numerals to spoken words (`{"13,000": "thirteen thousand"}`) so ASR matching doesn't fail on digits.
 - Run one TTS process at a time; the 1.7B model is memory-hungry.
 - `finalize.sh` runs ASR and pitch on every take, picks one per line, trims, loudness-normalises to -16 LUFS, re-runs ASR on the finals and writes `timing_narrator.js`. After listening, put corrections in `voice/picks_override.json` (`{"l3_name": 2}`) and rerun with `SKIP_PICK=1`.
-- Voice Design (describing a voice in words) is a Qwen3-TTS mode that `narrate.py` doesn't drive. Generate with it elsewhere and use path C.
+- Voice Design (describing a voice in words) is a Qwen3-TTS mode that `narrate.py` doesn't drive. Generate with it elsewhere and use path B.
 
-## Path C: your own recording or another TTS
+## Path B: your own recording or another TTS
 
 - Put one WAV per line in `voice/final_narrator/<id>.wav`, or raw takes as `voice/takes/narrator/<id>_<k>.wav` and run `finalize.sh` as above.
 - For finished lines, transcribe them, write `voice/chosen_narrator.json` as `{id: "voice/final_narrator/<id>.wav"}`, then from `narration/`:
@@ -85,7 +69,7 @@ $ASR_PY $PAPERCUT_LIB/voice/asr.py voice/final_narrator/*.wav > voice/asr_narrat
 CHOSEN=voice/chosen_narrator.json TIMING_OUT=timing_narrator.js python3 build_timing.py voice/asr_narrator_final.json
 ```
 
-## Path D: placeholder
+## Path C: placeholder
 
 From the `narration/` folder:
 
@@ -94,6 +78,22 @@ python3 $PAPERCUT_LIB/tools/placeholder_vo.py [--wps 3.0] [--say [VOICE]]
 ```
 
 It writes silent WAVs (or the macOS `say` voice with `--say`) and `timing_narrator.js` from `script.json` alone, spreading word times by word length. `--wps 3.5` to `4` approximates the target pace (default 3.0). The reel can be built and timed first and re-voiced later: swap the WAVs, rerun `finalize.sh`, rerun `build_vo.py`, and the word cues follow.
+
+## Path D: ElevenLabs through DeepSpace
+
+From the series folder:
+
+```
+cp $PAPERCUT_LIB/voice/voice.example.json voice/voice.json     # once per series; edit the "elevenlabs" block
+python3 $PAPERCUT_LIB/voice/deepspace_voice.py voice/voice.json episodes/NN-slug/narration
+```
+
+- One `elevenlabs/generate-speech-with-timestamps` call per script line. Word timings come from ElevenLabs' character alignment, so no ASR is needed. Each line is cut to its speech, high-passed and normalised to -16 LUFS at 48 kHz mono, and the script writes `voice/final_narrator/`, `voice/chosen_narrator.json`, `voice/asr_narrator_final.json` and `timing_narrator.js`, the same files `finalize.sh` writes.
+- `voice.json` `elevenlabs`: `voice_id` (default `6WwXjDDEMyNmFG95zycZ`, Eldrin, a crisp British baritone), `model_id` (`eleven_v4_turbo`, the cheapest), `voice_settings` (`stability`, `similarity_boost`, `style`). List voices with `deepspace integrations invoke elevenlabs/list-voices --json -y -d '{}'` (a small paid call). If a call prints a retirement warning, switch to the voice it names.
+- A line's `tts` field is spoken instead of `text`, and captions keep `text` (for example `"text": "342 chests"`, `"tts": "three hundred and forty-two chests"`).
+- Re-voice single lines with `ONLY=l3_name,l5_peak`; the other lines keep their files. Listen to the first lines before voicing the rest.
+- ElevenLabs reads at about 2.3-2.6 words a second, slower than the 3.5-4 target, and its `speed` setting has no effect through DeepSpace. Shorten lines instead (see the delivery rules).
+- Emphasis: ElevenLabs takes no `instruct`. Put the stress into punctuation and word order (a short sentence for the key word, a colon before the number).
 
 ## Delivery rules
 

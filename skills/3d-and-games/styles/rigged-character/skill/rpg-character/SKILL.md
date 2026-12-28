@@ -15,7 +15,7 @@ deepspace auth login
 ```
 
 The fal calls (Seedream concepts, Hunyuan-3D mesh) run through DeepSpace and are billed to the user's DeepSpace
-account at fal's cost, so no fal key is needed.
+credits, so no fal key is needed.
 
 One idea ("a dwarf miner") → a rigged voxel humanoid with 33 game-ready clips, weapon slots on both
 hands and voxel props (sword, axe, pickaxe, staff), exported as glTF. The animations are not authored per

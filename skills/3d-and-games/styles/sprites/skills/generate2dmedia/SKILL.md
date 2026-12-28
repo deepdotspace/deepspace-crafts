@@ -16,7 +16,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no OpenAI, Google, xAI, BytePlus or fal keys (a key of their own still works as an extra route). A web game built with these sprites can be published with `npm create deepspace` and `deepspace deploy` (optional).
+Usage is billed to their DeepSpace credits, so they need no OpenAI, Google, xAI, BytePlus or fal keys (a key of their own still works as an extra route). A web game built with these sprites can be published with `npm create deepspace` and `deepspace deploy` (optional).
 
 ## Use when
 

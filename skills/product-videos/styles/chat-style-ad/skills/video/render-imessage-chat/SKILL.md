@@ -18,7 +18,7 @@ deepspace auth login
 ```
 
 Rendering the chat is free and local. The optional paid steps (a chat photo, a music bed) run
-through DeepSpace and are billed to the user's DeepSpace account at the provider's cost, so no
+through DeepSpace and are billed to the user's DeepSpace credits, so no
 fal or ElevenLabs keys are needed. Write the conversation and end-card copy yourself; no model
 call is needed for the script.
 

@@ -13,7 +13,7 @@ metadata:
 
 The **image-generation engine** of the product-shots ecosystem. A single, parameterised entry point: routes the request to the correct DeepSpace endpoint based on the model and whether reference images are passed, preprocesses reference images, and returns a saved file path.
 
-**Backend: DeepSpace.** `scripts/generate.py` calls `deepspace integrations invoke` as a subprocess. Usage is billed to the user's DeepSpace account at the provider's cost, so no fal, OpenAI or Gemini keys are needed.
+**Backend: DeepSpace.** `scripts/generate.py` calls `deepspace integrations invoke` as a subprocess. Usage is billed to the user's DeepSpace credits, so no fal, OpenAI or Gemini keys are needed.
 
 | Model | Text-only prompt | With `--reference-image` |
 |---|---|---|
@@ -29,7 +29,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no fal, OpenAI or Gemini keys. Then install the one Python dependency once with `bash scripts/setup.sh` (Pillow).
+Usage is billed to their DeepSpace credits, so they need no fal, OpenAI or Gemini keys. Then install the one Python dependency once with `bash scripts/setup.sh` (Pillow).
 
 Never ask the user to paste a key into chat; the DeepSpace login is the only credential.
 

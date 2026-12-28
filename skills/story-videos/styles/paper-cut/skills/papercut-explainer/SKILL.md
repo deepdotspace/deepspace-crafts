@@ -16,7 +16,7 @@ Reuse the style and the storytelling, not the worked examples' content. Every pr
 
 ## Before you start
 
-The paid steps, the ElevenLabs voice and any generated backdrops, textures or props (Nano Banana 3 on fal), run through DeepSpace and are billed to the user's DeepSpace account at the provider's cost, so no ElevenLabs, fal or other keys are needed. Rendering, sound and QA stay local. Check the CLI once:
+The paid steps, the ElevenLabs voice and any generated backdrops, textures or props (Nano Banana 3 on fal), run through DeepSpace and are billed to the user's DeepSpace credits, so no ElevenLabs, fal or other keys are needed. Rendering, sound and QA stay local. Check the CLI once:
 
 ```
 deepspace auth whoami

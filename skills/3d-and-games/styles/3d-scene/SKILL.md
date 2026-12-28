@@ -22,7 +22,7 @@ deepspace auth login
 ```
 
 Every image and image→3D call in `generate/` runs on fal through DeepSpace and is billed to the user's DeepSpace
-account at fal's cost, so no fal key is needed.
+credits, so no fal key is needed.
 
 **Get the spend approved before any paid call.** Tell the user the estimate (about $1.65 per generated prop, so about
 $150 for a ~90-prop scene; see "Budget and time") and that it also needs Blender and a GPU, then wait for their go.

@@ -2,8 +2,7 @@
 """Small Tripo client for skill-driven 3D asset generation.
 
 Without TRIPO_API_KEY, generation (text, image) and decimation run on Tripo's models on fal through DeepSpace: the
-`deepspace` CLI (`deepspace integrations invoke fal/run-model`, then `fal/get-result`), billed to the DeepSpace account
-at the provider's cost. Their task IDs start with `ds-`. Rig-check, rigging, retargeting, retexturing and format
+`deepspace` CLI (`deepspace integrations invoke fal/run-model`, then `fal/get-result`), billed to the user's DeepSpace credits. Their task IDs start with `ds-`. Rig-check, rigging, retargeting, retexturing and format
 conversion other than GLB decimation are Tripo OpenAPI v3 calls, which need TRIPO_API_KEY.
 """
 

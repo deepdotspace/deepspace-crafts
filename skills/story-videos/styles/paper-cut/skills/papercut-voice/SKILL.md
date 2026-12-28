@@ -9,7 +9,7 @@ Every later stage needs two things in the narration folder: `voice/final_narrato
 
 ## Before you start
 
-Path D runs ElevenLabs through DeepSpace and is billed to the user's DeepSpace account at the provider's cost (about $0.03 for a 90-word reel), so no ElevenLabs key is needed. Check the CLI once:
+Path D runs ElevenLabs through DeepSpace and is billed to the user's DeepSpace credits (from about $0.03 for a 90-word reel), so no ElevenLabs key is needed. Check the CLI once:
 
 ```
 deepspace auth whoami

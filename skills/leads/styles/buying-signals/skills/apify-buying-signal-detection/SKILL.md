@@ -32,7 +32,7 @@ If that fails, ask the user to run:
     npm install -g deepspace
     deepspace auth login
 
-Actor usage is billed to their DeepSpace account at Apify's cost. The scripts start each run and poll it until it finishes (see "Running an Actor" below for the raw commands).
+Actor usage is billed to their DeepSpace credits. The scripts start each run and poll it until it finishes (see "Running an Actor" below for the raw commands).
 
 You also need:
 

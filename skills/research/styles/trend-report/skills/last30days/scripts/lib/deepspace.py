@@ -2,7 +2,7 @@
 
 The skill shells out to the DeepSpace CLI (``npm install -g deepspace`` then
 ``deepspace auth login``), so the user needs no provider keys: usage is billed
-to their DeepSpace account at the provider's cost.
+to their DeepSpace credits.
 
     call("twitterapi/search-tweets", {"query": "..."})  -> response ``data``
     run_actor("user/actor", {...}, max_items=10)       -> dataset items

@@ -25,7 +25,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Sound effects are billed to the user's DeepSpace account at fal's price for the ElevenLabs model (about $0.002 per second of audio when checked in December 2026), so they need no ElevenLabs or fal key.
+Sound effects are billed to the user's DeepSpace credits for the ElevenLabs model (from about $0.002 per second of audio when checked in December 2026), so they need no ElevenLabs or fal key.
 
 ## Quick Start (CLI)
 

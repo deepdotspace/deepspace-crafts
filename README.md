@@ -4,7 +4,7 @@ Thirteen crafts for your agent, each an agent skill that makes things: story vid
 
 Each skill is a short router. Its description names what it makes and its styles, so the agent loads it at the right moment. The router then points the agent at one style, such as Kurzgesagt or Vox explainer under `story-videos`, and the agent reads that style's own SKILL.md. Only the 13 router descriptions sit in the agent's context; a style loads only when it is used.
 
-Every style is an open-source skill by another author, adapted by DeepSpace so that its model and data calls run through `deepspace integrations invoke`. The user needs a DeepSpace account and no fal, OpenAI, ElevenLabs, Apify or other provider keys. Usage is billed to their DeepSpace account at the provider's cost.
+Every style is an open-source skill by another author, adapted by DeepSpace so that its model and data calls run through `deepspace integrations invoke`. The user needs a DeepSpace account and no fal, OpenAI, ElevenLabs, Apify or other provider keys. Usage is billed to their DeepSpace credits.
 
 ## Install
 

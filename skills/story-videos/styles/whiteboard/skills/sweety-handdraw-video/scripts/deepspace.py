@@ -3,7 +3,7 @@
     invoke('speech/text-to-speech', {...})        one integration call -> its data
     fal('google/nano-banana-3', {...}, hold=2)    fal/run-model, then poll fal/get-result until COMPLETED -> result data
 
-Usage is billed to the user's DeepSpace account at the provider's cost. The CLI is found as `deepspace` on PATH
+Usage is billed to the user's DeepSpace credits. The CLI is found as `deepspace` on PATH
 (override with DEEPSPACE_BIN, e.g. "npx -y deepspace").
 """
 import base64

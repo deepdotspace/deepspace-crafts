@@ -37,8 +37,7 @@ See the `description:` block in `SKILL.md` for the full trigger list.
 A DeepSpace account and the DeepSpace CLI (`npm install -g deepspace && deepspace auth login`).
 The skill runs `apify/instagram-profile-scraper`, `apify/brand-collaboration-scraper`,
 `apify/instagram-post-scraper` and `apify/instagram-reel-scraper` through
-`deepspace integrations invoke apify/run-actor`, billed to the DeepSpace account at Apify's
-cost. No Apify account, token or MCP server is needed.
+`deepspace integrations invoke apify/run-actor`, billed to the user's DeepSpace credits. No Apify account, token or MCP server is needed.
 
 ## Install
 

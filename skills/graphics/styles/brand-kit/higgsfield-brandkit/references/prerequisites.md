@@ -65,7 +65,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to the user's DeepSpace account at the provider's cost. Never ask the user to paste an access token into chat.
+Usage is billed to the user's DeepSpace credits. Never ask the user to paste an access token into chat.
 
 ## Network requirements
 

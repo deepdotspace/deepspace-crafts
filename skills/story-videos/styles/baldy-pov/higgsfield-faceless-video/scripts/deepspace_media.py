@@ -2,7 +2,7 @@
 """Run this skill's paid generations through DeepSpace and save the results locally.
 
 Every call goes through the DeepSpace CLI (`deepspace integrations invoke`) and is
-billed to the user's DeepSpace account at the provider's cost. No provider keys.
+billed to the user's DeepSpace credits. No provider keys.
 
     image   Nano Banana 3 on fal: text-only -> google/nano-banana-3,
             with --image references -> google/nano-banana-3/edit

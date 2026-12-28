@@ -2,7 +2,7 @@
 
 This guide supplements [selected-provider execution](autopilot.md#selected-provider-execution) and the [unified A workflow](mode-execution-boundaries.md#a-unified-workflow). Always respect the Skill's resolution priority first: **explicit user choice → selected style contract → available configured route**.
 
-Every paid route below runs through **DeepSpace**, so the user needs one DeepSpace login and no provider API keys. Usage is billed to their DeepSpace account at the provider's cost. If `deepspace auth whoami` fails, ask the user to run `npm install -g deepspace` and `deepspace auth login`.
+Every paid route below runs through **DeepSpace**, so the user needs one DeepSpace login and no provider API keys. Usage is billed to their DeepSpace credits. If `deepspace auth whoami` fails, ask the user to run `npm install -g deepspace` and `deepspace auth login`.
 
 ## Light-Touch Proactive & Style-Filtered Guidance
 

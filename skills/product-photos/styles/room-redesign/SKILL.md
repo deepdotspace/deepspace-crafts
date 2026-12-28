@@ -27,7 +27,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no Gemini or other provider keys. Optional: the finished deck can be published as a web page with `npm create deepspace` and `deepspace deploy`.
+Usage is billed to their DeepSpace credits, so they need no Gemini or other provider keys. Optional: the finished deck can be published as a web page with `npm create deepspace` and `deepspace deploy`.
 
 ---
 

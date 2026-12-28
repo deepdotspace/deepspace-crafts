@@ -22,7 +22,7 @@ If that fails, ask the user to run:
     npm install -g deepspace
     deepspace auth login
 
-Actor usage is billed to their DeepSpace account at Apify's cost. Each command below starts a run and returns a `jobId`; poll it until it finishes (see Step 4).
+Actor usage is billed to their DeepSpace credits. Each command below starts a run and returns a `jobId`; poll it until it finishes (see Step 4).
 
 `jq` is recommended for quick extraction and filtering (`brew install jq` on macOS, `apt install jq` on Linux).
 

@@ -36,7 +36,7 @@ deepspace auth login
 ```
 
 Every fal call (masks, depth, normals, generated views) runs through DeepSpace and is billed to their DeepSpace
-account at fal's cost, so they need no fal key. Without a login, only the offline routes work (a cut-out PNG and
+credits, so they need no fal key. Without a login, only the offline routes work (a cut-out PNG and
 imported views).
 
 One image in, a sculpt out that you can prove: every surface the image shows is fitted to that image's own

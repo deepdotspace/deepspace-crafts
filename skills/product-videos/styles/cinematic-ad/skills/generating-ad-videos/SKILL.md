@@ -31,7 +31,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no fal, ElevenLabs or Gemini keys. Under the hood a clip is `deepspace integrations invoke fal/run-model --json -y -f body.json`, where `body.json` holds `{"model_id": "bytedance/seedance-2.0/fast/image-to-video", "input": {...}}`, then `fal/get-result` until it completes, fails or hits the time limit; the tools do this for you.
+Usage is billed to their DeepSpace credits, so they need no fal, ElevenLabs or Gemini keys. Under the hood a clip is `deepspace integrations invoke fal/run-model --json -y -f body.json`, where `body.json` holds `{"model_id": "bytedance/seedance-2.0/fast/image-to-video", "input": {...}}`, then `fal/get-result` until it completes, fails or hits the time limit; the tools do this for you.
 
 ## Workflow
 

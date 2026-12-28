@@ -28,7 +28,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at DataForSEO's cost (a live SERP is about $0.002, a Google Ads volume lookup about $0.09 for up to 1,000 keywords). `jq` must be installed.
+Usage is billed to their DeepSpace credits (a live SERP is from about $0.002, a Google Ads volume lookup from about $0.09 for up to 1,000 keywords). `jq` must be installed.
 
 ## Step 0: The DeepSpace helper
 

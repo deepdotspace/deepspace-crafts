@@ -1,6 +1,6 @@
 # DeepSpace sign-in and plugin execution
 
-Every Fal model call runs through the DeepSpace CLI: `deepspace integrations invoke fal/run-model` starts a run and `fal/get-result` polls it. Usage is billed to the signed-in DeepSpace account at fal's cost, so there is no Fal key to configure, request or store. Each request holds `MAX_COST_USD` (default 3) and settles to the actual cost. Set `DEEPSPACE_CLI` to point at a different CLI executable.
+Every Fal model call runs through the DeepSpace CLI: `deepspace integrations invoke fal/run-model` starts a run and `fal/get-result` polls it. Usage is billed to the signed-in user's DeepSpace credits, so there is no Fal key to configure, request or store. Each request holds `MAX_COST_USD` (default 3) and settles to the actual cost. Set `DEEPSPACE_CLI` to point at a different CLI executable.
 
 Check the sign-in with `deepspace auth whoami`. If it fails, ask the user to run:
 

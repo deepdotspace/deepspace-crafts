@@ -50,7 +50,7 @@ tell the user to run:
 npm install -g deepspace
 deepspace auth login
 ```
-Usage is billed to their DeepSpace account at the provider's cost, so they need no fal,
+Usage is billed to their DeepSpace credits, so they need no fal,
 ElevenLabs or other provider keys.
 
 ## Prerequisites (check, don't skip)

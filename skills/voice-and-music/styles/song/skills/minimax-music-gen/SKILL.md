@@ -32,7 +32,7 @@ integration. Supports two creation modes: **Basic** (one-sentence-in, song-out) 
   npm install -g deepspace
   deepspace auth login
   ```
-  Each song is billed to the user's DeepSpace account at fal's price for MiniMax Music
+  Each song is billed to the user's DeepSpace credits for MiniMax Music
   (about $0.15 per song), so no MiniMax API key is needed.
 
 - **Audio player** (recommended): `mpv`, `ffplay`, or `afplay` (macOS built-in) for local

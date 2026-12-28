@@ -3,7 +3,7 @@
 
 Every call runs the DeepSpace CLI (`deepspace integrations invoke ... --json -y`), so the
 user needs only a DeepSpace account (`npm install -g deepspace && deepspace auth login`);
-usage is billed to that account at the provider's cost. No fal or ElevenLabs keys.
+usage is billed to that account's credits. No fal or ElevenLabs keys.
 
   deepspace_media.py image --prompt "..." --out keyframes/scene-01.png [--aspect 9:16] [--resolution 2K] [--ref anchor.png ...]
   deepspace_media.py video --image keyframes/scene-01.png --prompt "..." --duration 5 --out clips/clip-01.mp4

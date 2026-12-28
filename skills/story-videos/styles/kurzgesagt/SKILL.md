@@ -13,7 +13,7 @@ Narration and sound effects run through DeepSpace, so no ElevenLabs key is neede
 npm install -g deepspace
 deepspace auth login
 ```
-Usage is billed to their DeepSpace account at the provider's cost (about $0.01 of voice per 100 characters, $0.002 per second of sound effect).
+Usage is billed to their DeepSpace credits (from about $0.01 of voice per 100 characters, $0.002 per second of sound effect).
 
 ## Before anything
 1. State the job in one line: `Doing · Keeping · Changing`.

@@ -26,7 +26,7 @@
       "label": "fal.ai through DeepSpace",
       "keyEnv": ["FAL_KEY"],
       "apiBase": "https://queue.fal.run",
-      "auth": "the deepspace CLI (deepspace auth login), billed to the DeepSpace account at fal's cost; with FORGE_FAL_DIRECT=1: Authorization: Key <FAL_KEY>",
+      "auth": "the deepspace CLI (deepspace auth login), billed to the user's DeepSpace credits; with FORGE_FAL_DIRECT=1: Authorization: Key <FAL_KEY>",
       "kinds": ["image", "video"],
       "verifiedAt": "2026-10-06",
       "docs": ["https://fal.ai/docs/model-apis/model-endpoints/queue", "https://fal.ai/docs/documentation/model-apis/errors.md", "https://fal.ai/docs/documentation/model-apis/media-expiration", "https://fal.ai/docs/documentation/setting-up/authentication.md", "https://github.com/fal-ai/fal/blob/main/projects/fal_client/src/fal_client/client.py"],

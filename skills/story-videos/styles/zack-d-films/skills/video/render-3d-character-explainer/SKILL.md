@@ -16,7 +16,7 @@ deepspace auth login
 ```
 
 The paid steps (keyframes, clips, voiceover, music) run through DeepSpace and are billed to the
-user's DeepSpace account at the provider's cost, so no fal or ElevenLabs keys are needed.
+user's DeepSpace credits, so no fal or ElevenLabs keys are needed.
 
 The free, deterministic renderer for the **3d-character-explainer** video ad format — an
 animated character spot (art style is the user's choice; the demo was glossy Pixar-style 3D) built on an **"N types of X" listicle** spine, where a recurring

@@ -1,5 +1,5 @@
 # Paid model calls for the library, all through the DeepSpace CLI (`deepspace integrations invoke`).
-# DeepSpace bills the user's account at the provider's cost, so no ElevenLabs or fal keys are needed.
+# DeepSpace bills the user's DeepSpace credits, so no ElevenLabs or fal keys are needed.
 # Setup once: npm install -g deepspace && deepspace auth login   (check: deepspace auth whoami)
 #   call(target, body)        one endpoint, body sent on stdin (-f -), returns the JSON envelope
 #   fal(model, inp, hold)     submit a fal job, poll it (bounded), return {"output", "cost"}

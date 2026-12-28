@@ -1,7 +1,7 @@
 """Run Apify Actors through the DeepSpace CLI (`deepspace integrations invoke`).
 
 The user needs a logged-in DeepSpace CLI (`npm install -g deepspace && deepspace auth login`);
-no Apify token. Usage is billed to their DeepSpace account at Apify's cost.
+no Apify token. Usage is billed to their DeepSpace credits.
 """
 from __future__ import annotations
 

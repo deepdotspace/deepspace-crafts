@@ -18,7 +18,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Image generation is billed to their DeepSpace account at the provider's cost, so they need no fal, OpenAI or other keys. Everything after the sheet (carving, viewer, engines) runs locally. A web viewer or game built from the stack can be published with `npm create deepspace` and `deepspace deploy` (optional).
+Image generation is billed to their DeepSpace credits, so they need no fal, OpenAI or other keys. Everything after the sheet (carving, viewer, engines) runs locally. A web viewer or game built from the stack can be published with `npm create deepspace` and `deepspace deploy` (optional).
 
 ## 0. Pick the path
 

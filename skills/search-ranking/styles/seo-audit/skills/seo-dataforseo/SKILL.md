@@ -31,7 +31,7 @@ Run `deepspace auth whoami`. If it fails, tell the user to run:
 npm install -g deepspace
 deepspace auth login
 ```
-DataForSEO usage is billed to their DeepSpace account at DataForSEO's cost, so
+DataForSEO usage is billed to their DeepSpace credits, so
 they need no DataForSEO account, login or MCP server.
 
 ## How to call DataForSEO

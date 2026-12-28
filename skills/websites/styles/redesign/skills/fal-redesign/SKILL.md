@@ -24,7 +24,7 @@ The agent reads `after.png` + `changes.md` + `tokens.json`, applies the spec to 
 
 ## Before you start
 
-This fork runs every model call through DeepSpace. Check `deepspace auth whoami`; if it fails, ask the user to run `npm install -g deepspace` and then `deepspace auth login`. Usage (Claude and fal) is billed to their DeepSpace account at the provider's cost, so no fal or OpenRouter key is needed. The runtime calls the `deepspace` CLI as a subprocess, so it must be on `PATH`. Optional: to publish the redesigned site, wrap it in an app with `npm create deepspace` and ship it with `deepspace deploy`.
+This fork runs every model call through DeepSpace. Check `deepspace auth whoami`; if it fails, ask the user to run `npm install -g deepspace` and then `deepspace auth login`. Usage (Claude and fal) is billed to their DeepSpace credits, so no fal or OpenRouter key is needed. The runtime calls the `deepspace` CLI as a subprocess, so it must be on `PATH`. Optional: to publish the redesigned site, wrap it in an app with `npm create deepspace` and ship it with `deepspace deploy`.
 
 ## When to invoke
 

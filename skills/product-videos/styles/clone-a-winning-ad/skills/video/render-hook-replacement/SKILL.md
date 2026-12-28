@@ -31,7 +31,7 @@ deepspace auth login
 ```
 
 Generated footage and voice then run through DeepSpace and are billed to the user's DeepSpace
-account at the provider's cost, so no fal or ElevenLabs keys are needed.
+credits, so no fal or ElevenLabs keys are needed.
 
 ## Purpose
 

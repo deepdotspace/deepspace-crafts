@@ -56,9 +56,9 @@ Other models (Seedream, Flux, Qwen image edit and so on) are available on fal th
 | Model | Typical cost | Strength |
 |---|---|---|
 | **`nano-banana-3`** ⭐ | ≈ $0.04 per 1K text-only image; more at 2K/4K and for edits | Google's Nano Banana 3. All-rounder: strong photorealism, creative output, native image-to-image. **Default for text-free output.** Can garble small on-image text — do NOT use for headlines / labels / CTAs. |
-| `gpt-image-2` | billed at OpenAI's actual cost (varies with size and quality) | OpenAI's image model. Excellent prompt adherence. **Required for any on-image text** (headlines, callout labels, price chips, CTA buttons). OpenAI retires it on 2027-02-10; fal also hosts `openai/gpt-image-2.6/sunburst/text-to-image`. |
+| `gpt-image-2` | billed to DeepSpace credits (varies with size and quality) | OpenAI's image model. Excellent prompt adherence. **Required for any on-image text** (headlines, callout labels, price chips, CTA buttons). OpenAI retires it on 2027-02-10; fal also hosts `openai/gpt-image-2.6/sunburst/text-to-image`. |
 
-Costs are what DeepSpace bills at the provider's price; the script prints the cost of every call.
+Usage is billed to DeepSpace credits; the script prints the cost of every call.
 
 ## Decision Tree
 

@@ -29,7 +29,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at Apify's cost: about $0.002 per post, reaction or comment collected, so 20 competitors x 30 posts x 100 engagements is roughly $120, and the defaults below for 5 competitors are about $5 at most. The script stops at `--max-usd`.
+Usage is billed to their DeepSpace credits. Apify's price is about $0.002 per post, reaction or comment collected, so 20 competitors x 30 posts x 100 engagements is roughly $120, and the defaults below for 5 competitors are about $5 at most; DeepSpace's markup comes on top. The script stops at `--max-usd`.
 
 ## Steps
 

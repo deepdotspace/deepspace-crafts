@@ -22,7 +22,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Every model and data call runs through DeepSpace (`deepspace integrations invoke ...`) and is billed to the user's DeepSpace account at the provider's cost, so they need no fal, OpenAI, ElevenLabs, Apify or other provider keys.
+Every model and data call runs through DeepSpace (`deepspace integrations invoke ...`) and is billed to the user's DeepSpace credits, so they need no fal, OpenAI, ElevenLabs, Apify or other provider keys.
 
 ## Styles
 

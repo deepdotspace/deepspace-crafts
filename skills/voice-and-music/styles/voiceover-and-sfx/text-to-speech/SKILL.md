@@ -25,7 +25,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Speech is billed to the user's DeepSpace account at ElevenLabs' per-character price, so they need no ElevenLabs key. If the speech is for a website or web app, it can be published with `npm create deepspace` and `deepspace deploy`.
+Speech is billed to the user's DeepSpace credits, so they need no ElevenLabs key. If the speech is for a website or web app, it can be published with `npm create deepspace` and `deepspace deploy`.
 
 ## Quick Start
 

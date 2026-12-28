@@ -22,7 +22,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no fal or other provider keys. Code-built models (the motor demo) need no account at all. The finished page is static and can be published with `npm create deepspace` and `deepspace deploy` (optional).
+Usage is billed to their DeepSpace credits, so they need no fal or other provider keys. Code-built models (the motor demo) need no account at all. The finished page is static and can be published with `npm create deepspace` and `deepspace deploy` (optional).
 
 ## Tools
 

@@ -25,7 +25,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to the user's DeepSpace account at ElevenLabs' cost: creating an agent costs about $0.013 on a paid plan ($0.04 on the free plan), and each conversation is billed for the provider's reported cost of the call. A voice agent needs a web page to talk through; build it with `npm create deepspace` and publish it with `deepspace deploy`.
+Usage is billed to the user's DeepSpace credits: creating an agent costs about $0.013 on a paid plan ($0.04 on the free plan), and each conversation is billed by what the call used. A voice agent needs a web page to talk through; build it with `npm create deepspace` and publish it with `deepspace deploy`.
 
 ## How it works through DeepSpace
 

@@ -16,7 +16,7 @@ If that fails, tell the person to run:
 npm install -g deepspace
 deepspace auth login
 ```
-Usage is billed to their DeepSpace account at the provider's cost, so they need no fal, ElevenLabs, Higgsfield or Suno account and no API keys.
+Usage is billed to their DeepSpace credits, so they need no fal, ElevenLabs, Higgsfield or Suno account and no API keys.
 
 Short films rendered from code: a web page draws every frame as a pure function of time, headless Chrome captures the frames, ffmpeg makes the MP4. This is how the Opus 5.5 videos that spread on X were made (a music video, a product explainer, a fight game built from four images). The model is capable of stunning work here; what separates great from mediocre is the process around it: a look that fits the project, a real idea, a storyboard timed for the viewer, and honest self-review.
 

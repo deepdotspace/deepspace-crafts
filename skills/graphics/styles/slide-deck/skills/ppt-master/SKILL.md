@@ -31,7 +31,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to the user's DeepSpace account at the provider's cost, so they need no fal, Gemini, OpenAI or other keys. `scripts/image_gen.py` uses the DeepSpace backend by default (Nano Banana 3 for text-to-image, fal Nano Banana 3 Edit for reference edits and transparent backgrounds), so AI images take Path A without setting `IMAGE_BACKEND`.
+Usage is billed to the user's DeepSpace credits, so they need no fal, Gemini, OpenAI or other keys. `scripts/image_gen.py` uses the DeepSpace backend by default (Nano Banana 3 for text-to-image, fal Nano Banana 3 Edit for reference edits and transparent backgrounds), so AI images take Path A without setting `IMAGE_BACKEND`.
 
 ## Mandatory Load Order
 

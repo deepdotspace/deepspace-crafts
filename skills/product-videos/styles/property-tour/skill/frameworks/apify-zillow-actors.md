@@ -17,7 +17,7 @@ The Apify actor stack for pulling Zillow listings + photos, and how to call it t
 
 ## How to Call (DeepSpace CLI)
 
-Runs are billed to the user's DeepSpace account at Apify's cost. `maxTotalChargeUsd` caps a run.
+Runs are billed to the user's DeepSpace credits. `maxTotalChargeUsd` caps a run.
 
 1. **Inspect input** (only if unsure of fields): `deepspace integrations invoke apify/get-actor --json -y -d '{"actorId":"maxcopell/zillow-detail-scraper"}'` returns pricing and the input schema.
 2. **Run** the actor. Write the body to a file (or a quoted heredoc, as here) so an address with an apostrophe can't break the shell quoting:

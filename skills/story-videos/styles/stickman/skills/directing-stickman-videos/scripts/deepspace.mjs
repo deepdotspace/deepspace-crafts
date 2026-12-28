@@ -1,5 +1,5 @@
 // Calls DeepSpace integrations through the `deepspace` CLI (npm install -g deepspace && deepspace auth login).
-// Usage is billed to the user's DeepSpace account at the provider's cost; no provider API keys are needed.
+// Usage is billed to the user's DeepSpace credits; no provider API keys are needed.
 import {spawnSync} from 'node:child_process';
 
 const sleep = ms => new Promise(res => setTimeout(res, ms));

@@ -23,7 +23,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Image generation is billed to their DeepSpace account at the provider's cost,
+Image generation is billed to their DeepSpace credits,
 so they need no Gemini, Google or fal API key. Optional: the finished site can
 be published with `npm create deepspace` and `deepspace deploy`.
 

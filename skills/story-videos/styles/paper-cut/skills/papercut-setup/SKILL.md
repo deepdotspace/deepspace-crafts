@@ -9,7 +9,7 @@ A guided wrapper around `install.sh`. It checks what is installed, asks how much
 
 ## Before you start
 
-The voice (ElevenLabs) and generated art (Nano Banana 3) run through DeepSpace and are billed to the user's DeepSpace account at the provider's cost, so no ElevenLabs, fal or other keys are needed, and no multi-GB voice model either. Check the CLI:
+The voice (ElevenLabs) and generated art (Nano Banana 3) run through DeepSpace and are billed to the user's DeepSpace credits, so no ElevenLabs, fal or other keys are needed, and no multi-GB voice model either. Check the CLI:
 
 ```
 deepspace auth whoami

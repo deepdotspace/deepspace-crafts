@@ -25,7 +25,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Dubbing is billed to the user's DeepSpace account at fal's price for ElevenLabs Dubbing, about $0.60 per minute of source media per target language, so they need no ElevenLabs or fal key.
+Dubbing is billed to the user's DeepSpace credits for ElevenLabs Dubbing, from about $0.60 per minute of source media per target language, so they need no ElevenLabs or fal key.
 
 ## Workflow
 

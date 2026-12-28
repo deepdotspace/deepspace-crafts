@@ -2,8 +2,7 @@
 // Adapted from character-lab/generate/fal.mjs.
 //
 // Every fal call runs through DeepSpace (`deepspace integrations invoke fal/...`), so no fal key is needed:
-// log in once with `npm install -g deepspace && deepspace auth login`. Usage is billed to the DeepSpace account
-// at fal's cost.
+// log in once with `npm install -g deepspace && deepspace auth login`. Usage is billed to the user's DeepSpace credits.
 //   node generate/fal.mjs <command> [flags]
 //
 // Commands

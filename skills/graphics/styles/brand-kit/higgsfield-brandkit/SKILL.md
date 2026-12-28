@@ -29,7 +29,7 @@ Build a coherent identity and its requested applications. Treat supplied brand f
    deepspace auth login
    ```
 
-   Usage is billed to their DeepSpace account at the provider's cost, so they need no fal, OpenAI, Gemini or Higgsfield keys or credits.
+   Usage is billed to their DeepSpace credits, so they need no fal, OpenAI, Gemini or Higgsfield keys or credits.
 
 ## CLI mapping
 

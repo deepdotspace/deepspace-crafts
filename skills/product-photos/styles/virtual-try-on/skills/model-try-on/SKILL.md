@@ -18,7 +18,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no OpenAI, fal or other API keys.
+Usage is billed to their DeepSpace credits, so they need no OpenAI, fal or other API keys.
 
 ## Step 1 · Product identity lock (always first)
 

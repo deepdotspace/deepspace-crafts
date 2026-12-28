@@ -22,7 +22,7 @@ enable that data with:
 npm install -g deepspace
 deepspace auth login
 ```
-Usage is billed to their DeepSpace account at DataForSEO's cost, so they need
+Usage is billed to their DeepSpace credits, so they need
 no DataForSEO account. Without it, run the audit without DataForSEO and list
 it under `meta.unavailable`. Google APIs (PSI, CrUX, GSC, GA4), Moz, Bing and
 Matomo stay optional bring-your-own credentials, checked as described below.

@@ -2,8 +2,7 @@
 """
 Interior Vibing — DeepSpace bridge
 
-Models (all called through the DeepSpace CLI, billed to your DeepSpace account
-at the provider's cost; no API keys):
+Models (all called through the DeepSpace CLI, billed to your DeepSpace credits; no API keys):
   Analysis:   anthropic/chat-completion, claude-haiku-5-5 (vision + text)
   Generation: fal/run-model google/nano-banana-3/edit (Nano Banana 3 — edits the room photo)
 

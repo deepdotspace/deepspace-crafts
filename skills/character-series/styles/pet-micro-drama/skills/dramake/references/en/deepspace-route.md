@@ -1,6 +1,6 @@
 # Running Dramake on DeepSpace
 
-This fork's default execution surface is DeepSpace. Every paid still, shot, voice line, score and transcript goes through `deepspace integrations invoke`, so the user needs no fal, ElevenLabs or other provider keys. Usage is billed to their DeepSpace account at the provider's cost. Story, canon, QA and assembly stay local (Python and ffmpeg). The rest of Dramake is unchanged: the user may still pick another surface, and this file is just the route card for this one.
+This fork's default execution surface is DeepSpace. Every paid still, shot, voice line, score and transcript goes through `deepspace integrations invoke`, so the user needs no fal, ElevenLabs or other provider keys. Usage is billed to their DeepSpace credits. Story, canon, QA and assembly stay local (Python and ffmpeg). The rest of Dramake is unchanged: the user may still pick another surface, and this file is just the route card for this one.
 
 ## Before you start
 

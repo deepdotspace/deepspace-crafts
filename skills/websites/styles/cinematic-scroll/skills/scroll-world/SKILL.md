@@ -49,7 +49,7 @@ not the framework.
    deepspace auth login
    ```
    (`login` is interactive — you cannot run it.) Stills and clips are billed to their
-   DeepSpace account at fal's cost, so they need no Higgsfield, Monid, fal or other keys.
+   DeepSpace credits, so they need no Higgsfield, Monid, fal or other keys.
    Optional, at the end: the finished page can be published with `npm create deepspace`
    and `deepspace deploy`.
 2. **jq** on `$PATH` (the pipeline builds request bodies with it).

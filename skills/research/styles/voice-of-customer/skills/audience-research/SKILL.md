@@ -34,7 +34,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost. A full run is usually
+Usage is billed to their DeepSpace credits. A full run is usually
 well under $1 (one Reddit pull of 10 threads with 8 comments each costs about $0.06; a
 review-page read about $0.004). If they'd rather not, the skill still works on your own
 WebSearch and WebFetch, with smaller samples labelled as such.

@@ -117,8 +117,8 @@ cannot be sent is also an error, never a no-route); a usage error exits 2; Ctrl+
 ## Keys and the user config file
 
 fal.ai needs no key: when the `deepspace` CLI is installed (`npm install -g deepspace`, then
-`deepspace auth login`), every fal.ai request runs through it and is billed to the DeepSpace
-account at fal's cost; images go inline as data URIs. `DEEPSPACE` names another path to the CLI.
+`deepspace auth login`), every fal.ai request runs through it and is billed to the user's DeepSpace
+credits; images go inline as data URIs. `DEEPSPACE` names another path to the CLI.
 The other routes are optional. Each reads only its own key, the vendor's official variable name:
 
 | Provider | Key variable | Get a key |

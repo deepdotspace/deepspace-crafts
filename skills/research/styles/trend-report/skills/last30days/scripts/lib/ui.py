@@ -225,7 +225,7 @@ I just researched that for you. Here's what I've got right now:
 
 {status_line}
 
-More sources means better research, but it works fine as-is. Install DeepSpace (`npm install -g deepspace && deepspace auth login`) to add X, Reddit with comments, YouTube and web search with no provider keys; usage is billed to your DeepSpace account at the provider's cost. Run `brew install yt-dlp` for YouTube transcripts. HN and Polymarket are always free.
+More sources means better research, but it works fine as-is. Install DeepSpace (`npm install -g deepspace && deepspace auth login`) to add X, Reddit with comments, YouTube and web search with no provider keys; usage is billed to your DeepSpace credits. Run `brew install yt-dlp` for YouTube transcripts. HN and Polymarket are always free.
 
 Some examples of what you can do:
 - "last30 what are people saying about Figma"

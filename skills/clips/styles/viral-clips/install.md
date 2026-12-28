@@ -91,7 +91,7 @@ If you can't tell which agent you're in, ask the user once: "which agent am I ru
 
 ### 5. DeepSpace login
 
-Scribe transcription runs through DeepSpace and is billed to the user's DeepSpace account at the provider's cost, so no ElevenLabs key is needed.
+Scribe transcription runs through DeepSpace and is billed to the user's DeepSpace credits, so no ElevenLabs key is needed.
 
 ```bash
 deepspace auth whoami

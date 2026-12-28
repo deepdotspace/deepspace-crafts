@@ -16,7 +16,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Every Fal model call (images, H3 animation, music, stems, transcription, SFX) runs through `deepspace integrations invoke fal/run-model` and is billed to the user's DeepSpace account at the provider's cost, so they need no Fal or other API keys.
+Every Fal model call (images, H3 animation, music, stems, transcription, SFX) runs through `deepspace integrations invoke fal/run-model` and is billed to the user's DeepSpace credits, so they need no Fal or other API keys.
 
 Create a hyper quality, visually interesting, potentially very fun and viral music video. The default is purposeful, chaotic animation: surprising details, expressive character acting, visual jokes, varied scale, rhythmic camera changes and callbacks that keep the viewer hooked. Preserve a readable focal subject and use brief pauses to make peaks land. A quieter user brief overrides this default. Viral success is an ambition, never a promise.
 

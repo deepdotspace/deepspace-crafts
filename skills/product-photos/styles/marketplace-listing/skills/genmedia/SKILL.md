@@ -8,7 +8,7 @@ description: "Run fal models from a terminal through the DeepSpace CLI. Use for 
 In this fork every fal call goes through the DeepSpace CLI
 (`deepspace integrations invoke fal/...`). It replaces the genmedia CLI that the
 upstream skills used. You need no fal key: usage is billed to the user's DeepSpace
-account at fal's cost.
+credits.
 
 ## Before you start
 

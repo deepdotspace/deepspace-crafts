@@ -18,7 +18,7 @@ Create a clean thumbnail concept, generate each variant through DeepSpace with `
    npm install -g deepspace
    deepspace auth login
    ```
-   Usage is billed to their DeepSpace account at the provider's cost, so they need no fal, OpenAI, Gemini or Higgsfield keys or credits.
+   Usage is billed to their DeepSpace credits, so they need no fal, OpenAI, Gemini or Higgsfield keys or credits.
 2. Resolve `SKILL_ROOT` to this skill's installed directory. Every render goes through:
    ```bash
    python3 "$SKILL_ROOT/scripts/deepspace_image.py" --help

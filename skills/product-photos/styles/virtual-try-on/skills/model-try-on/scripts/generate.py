@@ -3,7 +3,7 @@
 
 Needs only the DeepSpace CLI, logged in once:
   npm install -g deepspace && deepspace auth login
-Usage is billed to your DeepSpace account at the provider's cost; no API keys.
+Usage is billed to your DeepSpace credits; no API keys.
 
 Models (--model):
   flare     -> GPT Image 2.5 Flare (default): new scenes, poses, quick variations

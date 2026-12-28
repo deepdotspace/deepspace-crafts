@@ -15,7 +15,7 @@ deepspace auth login
 ```
 
 The fal calls (Seedream concepts, Hunyuan-3D mesh) run through DeepSpace and are billed to the user's DeepSpace
-account at fal's cost, so no fal key is needed.
+credits, so no fal key is needed.
 
 Turns a one-line idea ("a cheerful corgi") into a rigged voxel creature with 13 animation
 clips, exported as glTF. Four stages, each with a QA gate. Run them in order; never skip a

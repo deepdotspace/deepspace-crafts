@@ -3,7 +3,7 @@
 deepspace.py — every paid model call in this repo goes through the DeepSpace CLI.
 
 One account, no provider keys: `npm install -g deepspace && deepspace auth login`.
-Usage is billed to the DeepSpace account at the provider's cost.
+Usage is billed to the user's DeepSpace credits.
 
   invoke(target, body)           one integration call, e.g. invoke("elevenlabs/generate-speech", {...})
   run_fal(model, input, max_usd) start a fal model run, poll it, return {"output": ..., "cost": ...}

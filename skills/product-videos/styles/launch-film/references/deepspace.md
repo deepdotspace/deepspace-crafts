@@ -1,6 +1,6 @@
 # DeepSpace: one account for every paid service
 
-Pictures, moving shots, a voice, real-world sound effects and a song all run through the DeepSpace CLI. The person needs no fal, ElevenLabs, Higgsfield or Suno account: usage is billed to their DeepSpace account at the provider's cost. The cost rule in SKILL.md still holds for every call: read the price, say it, wait for a yes.
+Pictures, moving shots, a voice, real-world sound effects and a song all run through the DeepSpace CLI. The person needs no fal, ElevenLabs, Higgsfield or Suno account: usage is billed to their DeepSpace credits. The cost rule in SKILL.md still holds for every call: read the price, say it, wait for a yes.
 
 ## Check it is there
 

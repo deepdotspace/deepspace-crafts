@@ -18,7 +18,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no Gemini, fal, or other keys. Cutting, captions, and rendering run locally and need no account.
+Usage is billed to their DeepSpace credits, so they need no Gemini, fal, or other keys. Cutting, captions, and rendering run locally and need no account.
 
 On first use, run `setup.sh`. If it lists missing tools, tell the user Video Short needs them and offer to install them with the commands it prints.
 

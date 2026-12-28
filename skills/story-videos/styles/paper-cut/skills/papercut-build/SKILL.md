@@ -9,7 +9,7 @@ Build every episode on the library instead of writing a Remotion project from sc
 
 ## Before you start
 
-Generated backdrops, textures and props (Nano Banana 3 on fal) and the voice (via `papercut-voice`) run through DeepSpace and are billed to the user's DeepSpace account at the provider's cost, so no ElevenLabs, fal or other keys are needed. Rendering, sound and QA stay local. Check the CLI once:
+Generated backdrops, textures and props (Nano Banana 3 on fal) and the voice (via `papercut-voice`) run through DeepSpace and are billed to the user's DeepSpace credits, so no ElevenLabs, fal or other keys are needed. Rendering, sound and QA stay local. Check the CLI once:
 
 ```
 deepspace auth whoami

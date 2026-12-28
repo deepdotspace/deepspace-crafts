@@ -1,6 +1,6 @@
 """Minimal fal client that runs every call through DeepSpace (`deepspace integrations invoke fal/...`), so no fal
-key is needed: log in once with `npm install -g deepspace && deepspace auth login`. Usage is billed to the DeepSpace
-account at fal's cost. Same interface as before: submit(endpoint, payload) -> job, wait(job) -> result, download()."""
+key is needed: log in once with `npm install -g deepspace && deepspace auth login`. Usage is billed to the user's DeepSpace
+credits. Same interface as before: submit(endpoint, payload) -> job, wait(job) -> result, download()."""
 import json, os, subprocess, tempfile, time, urllib.request
 
 DEEPSPACE = os.environ.get("DEEPSPACE", "deepspace")

@@ -14,7 +14,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no fal, Gemini, ElevenLabs or other provider keys. Pure-code styles (B3, B7, B9, B10) and free `edge-tts` narration need no account. See [recommended API providers](references/recommended-api-providers.md) for the bundled adapters and models.
+Usage is billed to their DeepSpace credits, so they need no fal, Gemini, ElevenLabs or other provider keys. Pure-code styles (B3, B7, B9, B10) and free `edge-tts` narration need no account. See [recommended API providers](references/recommended-api-providers.md) for the bundled adapters and models.
 
 **Media download.** Reference films, artwork, fonts and the sound library are not shipped in this folder. Before reading a mode's references or running its scripts, run `python3 scripts/fetch_assets.py <mode>` (`a2`, `a6`–`a8`, `b1`–`b10`; `previews` before showing the style picker; `audio` for the B sound library; `--list` shows every group and its size). It downloads them once from the upstream repo at the pinned commit (needs git) and puts them at their usual paths. `autopilot.mjs`, `character-explainer.mjs` and the audio scripts fetch what they need automatically.
 

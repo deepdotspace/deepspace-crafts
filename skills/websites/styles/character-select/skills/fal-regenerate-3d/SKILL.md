@@ -9,7 +9,7 @@ description: "Build a Three.js character selector with fal-generated 3D characte
 
 ## Before you start
 
-Check `deepspace auth whoami`. If it fails, ask the user to run `npm install -g deepspace` and then `deepspace auth login`. Usage is billed to their DeepSpace account at fal's cost, so no fal key is needed. Optionally, the finished page can be published as a DeepSpace app with `npm create deepspace` and `deepspace deploy`.
+Check `deepspace auth whoami`. If it fails, ask the user to run `npm install -g deepspace` and then `deepspace auth login`. Usage is billed to their DeepSpace credits, so no fal key is needed. Optionally, the finished page can be published as a DeepSpace app with `npm create deepspace` and `deepspace deploy`.
 
 End-to-end recipe to ship a polished, multi-character 3D web experience using fal.ai models.
 This is the recipe that powers **[fal-roster.vercel.app](https://fal-roster.vercel.app)**: a cyberpunk character selector with 10 unique operatives, each with a matching companion creature, environment-themed floor texture, animated background and color palette.

@@ -1,6 +1,6 @@
 """Optional: generate an image (Nano Banana), a video clip (Seedance), or a music bed (Lyria) through DeepSpace.
-Needs the DeepSpace CLI, logged in (npm install -g deepspace && deepspace auth login). Usage is billed to the
-DeepSpace account at the provider's cost; no Gemini or fal key is needed.
+Needs the DeepSpace CLI, logged in (npm install -g deepspace && deepspace auth login). Usage is billed to the user's
+DeepSpace credits; no Gemini or fal key is needed.
 usage: generate.py image OUT.jpg --prompt "..." [--aspect 9:16]
        generate.py video OUT.mp4 --prompt "..." [--image START.jpg] [--seconds 6] [--aspect 9:16]
        generate.py music OUT.mp3 --prompt "driving house groove, punchy drums and bass, no lead melody" [--seconds 45]

@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // Minimal DeepSpace client for showreel assets: instrumental music (ElevenLabs Music), hero stills
 // (Seedream 5 Pro, image-to-image from your logo), and camera moves (Kling v3 Turbo image-to-video).
-// All three run on fal through `deepspace integrations invoke`, billed to your DeepSpace account at
-// the provider's cost. Every command is a PAID call. Confirm with the user first.
+// All three run on fal through `deepspace integrations invoke`, billed to your DeepSpace credits. Every command is a PAID call. Confirm with the user first.
 //
 //   node media.mjs music --title "Broadcast" --style "punchy electronic showreel, 128 bpm, big drop" --seconds 45 --out assets/audio
 //   node media.mjs image --ref logo.png --prompt "photoreal 3D sculpture of this exact icon..." --out assets/img/hero.png

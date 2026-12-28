@@ -20,7 +20,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost (the Apify scrape and the fal video clips), so they need no Apify, Higgsfield, fal or other keys. ffmpeg must be installed for stitching.
+Usage is billed to their DeepSpace credits (the Apify scrape and the fal video clips), so they need no Apify, Higgsfield, fal or other keys. ffmpeg must be installed for stitching.
 
 ## What
 Turns a Zillow listing into a cinematic, room-by-room property walkthrough video. Pulls the listing and its photos via an Apify Zillow actor, animates each room into a short cinematic clip with an image-to-video model on fal (Seedance 2.0 by default), both called through the DeepSpace CLI, then stitches the clips into one finished walkthrough you can sell to listing agents.

@@ -3,7 +3,7 @@
 DeepSpace image generation backend (the default).
 
 Runs every request through the DeepSpace CLI, so no provider API key is needed:
-usage is billed to the signed-in DeepSpace account at the provider's cost.
+usage is billed to the signed-in user's DeepSpace credits.
 
   Text-to-image (default model gemini-nano-banana-3, i.e. Nano Banana 3):
     deepspace integrations invoke gemini/generate-image

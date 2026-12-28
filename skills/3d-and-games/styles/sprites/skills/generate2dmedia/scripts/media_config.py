@@ -2,7 +2,7 @@
 """API keys, model choices and provider order for the generate2dmedia API routes (owner decision 2026-10-06).
 
 fal.ai needs no key: its requests run through DeepSpace (the `deepspace` CLI, logged in with
-`deepspace auth login`), billed to the DeepSpace account at fal's cost. It counts as configured
+`deepspace auth login`), billed to the user's DeepSpace credits. It counts as configured
 whenever the CLI is installed (DEEPSPACE overrides its path); a missing login fails the first call
 with code "auth". A FAL_KEY of the user's own is used only on explicit opt-in: FORGE_FAL_DIRECT=1 in the
 environment or "fal_direct": true in the user config file; then fal requests go to fal.ai directly. The

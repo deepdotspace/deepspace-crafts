@@ -3,8 +3,7 @@
 
 Every call runs through the DeepSpace CLI (`deepspace integrations invoke`),
 so the only setup is a DeepSpace login (`npm install -g deepspace &&
-deepspace auth login`). Usage is billed to the DeepSpace account at the
-provider's cost; no fal, OpenAI or Gemini keys are needed.
+deepspace auth login`). Usage is billed to the user's DeepSpace credits; no fal, OpenAI or Gemini keys are needed.
 
 Routing (one rule: text-only prompts use the model's own endpoint, prompts
 with reference images use fal's edit variant of the same model):

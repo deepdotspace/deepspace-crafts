@@ -45,7 +45,7 @@ Auto setup gives you the core sources free in about 30 seconds:
 - Hacker News + Polymarket + GitHub (auto-on if the gh CLI is installed) - always on, zero config.
 - X/Twitter - optional. It stays available when you already configured it, or after you explicitly approve a browser-cookie read; skipping it never blocks research.
 
-Want X, Reddit with comments, YouTube search and web search without any provider keys? Install DeepSpace (`npm install -g deepspace && deepspace auth login`); usage is billed to your DeepSpace account at the provider's cost.
+Want X, Reddit with comments, YouTube search and web search without any provider keys? Install DeepSpace (`npm install -g deepspace && deepspace auth login`); usage is billed to your DeepSpace credits.
 
 Power users can turn on more sources in the Manual Setup guide (LinkedIn, Bluesky, Perplexity, and others) - each needs its own credential, so they are off by default."""
 

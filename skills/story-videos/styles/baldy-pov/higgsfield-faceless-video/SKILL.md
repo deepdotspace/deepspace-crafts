@@ -18,7 +18,7 @@ Create one finished video with a consistent visual style and narration. Every pa
    npm install -g deepspace
    deepspace auth login
    ```
-   Usage is billed to their DeepSpace account at the provider's cost, so they need no fal, ElevenLabs or Higgsfield keys or credits.
+   Usage is billed to their DeepSpace credits, so they need no fal, ElevenLabs or Higgsfield keys or credits.
 2. Resolve `SKILL_DIR` to this skill's installed directory. Every generation goes through:
    ```bash
    python3 "$SKILL_DIR/scripts/deepspace_media.py" --help

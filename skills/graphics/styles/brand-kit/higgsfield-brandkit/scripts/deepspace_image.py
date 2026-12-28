@@ -2,7 +2,7 @@
 """Generate or edit one image through DeepSpace and save it locally.
 
 Every call runs through the DeepSpace CLI (`deepspace integrations invoke`),
-billed to the user's DeepSpace account at the provider's cost. No provider keys.
+billed to the user's DeepSpace credits. No provider keys.
 
 Routing: text-only prompts use the model's own endpoint; prompts with --image
 references use fal's edit variant of the same model.

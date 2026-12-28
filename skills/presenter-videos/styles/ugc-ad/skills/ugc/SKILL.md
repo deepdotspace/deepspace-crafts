@@ -14,7 +14,7 @@ description: >
 
 This fork runs every fal call through DeepSpace. Check `deepspace auth whoami`;
 if it fails, ask the user to run `npm install -g deepspace` and then
-`deepspace auth login`. Usage is billed to their DeepSpace account at fal's cost,
+`deepspace auth login`. Usage is billed to their DeepSpace credits,
 so no fal or other provider key is needed. The `genmedia` skill has the command
 syntax for discovery, runs, polling and local files.
 

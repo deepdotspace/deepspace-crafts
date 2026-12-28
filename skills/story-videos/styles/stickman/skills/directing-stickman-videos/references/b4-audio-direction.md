@@ -8,7 +8,7 @@ Before any new voice call, save the exact narration script authorized for produc
 
 For new B4 production, resolve **Brian — Deep, Resonant and Comforting** in ElevenLabs (through DeepSpace) by **voice ID `nPczCjzI2devNBz1zQrb`**, not by a short-name match. Record the resolved provider, model and ID before generation. The accepted baseline used `eleven_multilingual_v2`, High quality, speed **1.00**, no pronunciation dictionary, no audio tags and empty style/direction fields. Retain those observed settings when available. Do not invent unexposed stability/similarity/style values or automatically add whisper/low-register directions. Brian remains the narrator across scenes, locations and emotional beats; a scripted exact-voice mimic uses that same voice, not a new actor.
 
-Generate Brian through DeepSpace; the user needs only a DeepSpace login, and usage is billed to their DeepSpace account at ElevenLabs' per-character cost. Mention that cost once when relevant. The response's `audioUrl` is a base64 MP3 data URL (decode it to `narration.mp3`), and `alignment` gives per-character timings for captions:
+Generate Brian through DeepSpace; the user needs only a DeepSpace login, and usage is billed to their DeepSpace credits. Mention that cost once when relevant. The response's `audioUrl` is a base64 MP3 data URL (decode it to `narration.mp3`), and `alignment` gives per-character timings for captions:
 
 ```bash
 # Build body.json with a JSON encoder so quotes and apostrophes in the approved script stay intact.

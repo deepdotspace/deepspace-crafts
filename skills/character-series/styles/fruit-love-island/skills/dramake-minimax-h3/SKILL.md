@@ -15,7 +15,7 @@ Use this skill when concentrating **Hero Insert** budget on short, high-impact a
 
 ## Before you start
 
-This DeepSpace fork runs its paid calls through DeepSpace, so the user needs no fal, ElevenLabs or other provider keys; usage is billed to their DeepSpace account at the provider's cost. Check the CLI with `deepspace auth whoami`. If it fails, ask the user to run:
+This DeepSpace fork runs its paid calls through DeepSpace, so the user needs no fal, ElevenLabs or other provider keys; usage is billed to their DeepSpace credits. Check the CLI with `deepspace auth whoami`. If it fails, ask the user to run:
 
 ```bash
 npm install -g deepspace

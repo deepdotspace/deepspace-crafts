@@ -22,7 +22,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost.
+Usage is billed to their DeepSpace credits.
 
 Run everything from the repo root. Layer production needs extra Python deps (the only tools
 in this repo that do): `pip install pillow rembg` (die-cuts) and `pip install playwright &&

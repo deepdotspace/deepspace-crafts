@@ -71,7 +71,7 @@ Configuration sources:
    - Clone repo root
    - `~/.ppt-master/.env`
 
-The default backend is `deepspace`: it needs no key, only a signed-in DeepSpace CLI (`npm install -g deepspace && deepspace auth login`), and bills the user's DeepSpace account at the provider's cost. Text-to-image runs `deepspace integrations invoke gemini/generate-image` with `gemini-nano-banana-3`; `--reference-image` edits and `--background transparent` run fal `google/nano-banana-3/edit` (or `google/nano-banana-3`) through `deepspace integrations invoke fal/run-model` and `fal/get-result`. Override the model with `--model` or `DEEPSPACE_MODEL` (any `gemini-*` image model, or any runnable fal model id). Set `IMAGE_BACKEND` only to use another provider with your own key; the examples below cover those.
+The default backend is `deepspace`: it needs no key, only a signed-in DeepSpace CLI (`npm install -g deepspace && deepspace auth login`), and bills the user's DeepSpace credits. Text-to-image runs `deepspace integrations invoke gemini/generate-image` with `gemini-nano-banana-3`; `--reference-image` edits and `--background transparent` run fal `google/nano-banana-3/edit` (or `google/nano-banana-3`) through `deepspace integrations invoke fal/run-model` and `fal/get-result`. Override the model with `--model` or `DEEPSPACE_MODEL` (any `gemini-*` image model, or any runnable fal model id). Set `IMAGE_BACKEND` only to use another provider with your own key; the examples below cover those.
 
 Example `.env`:
 

@@ -65,7 +65,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so they need no
+Usage is billed to their DeepSpace credits, so they need no
 fal, ElevenLabs or other provider keys.
 
 HyperFrames sends anonymous usage telemetry unless it is turned off. Turn it off once

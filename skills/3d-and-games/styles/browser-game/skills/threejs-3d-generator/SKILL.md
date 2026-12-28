@@ -26,7 +26,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost, so `text`, `image`, `status`, `download`, `resume` and `postprocess --type decimate` (or a GLB-only `conversion` with `--face-limit`) need no Tripo key; their task IDs start with `ds-`. A Three.js game built with these models can be published with `npm create deepspace` and `deepspace deploy` (optional).
+Usage is billed to their DeepSpace credits, so `text`, `image`, `status`, `download`, `resume` and `postprocess --type decimate` (or a GLB-only `conversion` with `--face-limit`) need no Tripo key; their task IDs start with `ds-`. A Three.js game built with these models can be published with `npm create deepspace` and `deepspace deploy` (optional).
 
 ## Tripo key (optional)
 

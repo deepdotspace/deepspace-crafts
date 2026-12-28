@@ -23,7 +23,7 @@ As a creator selling media to real estate agents, I want one command that turns 
 <steps>
 
 <step name="check_deepspace" priority="first">
-Run `deepspace auth whoami`. If it fails, ask the user to run `npm install -g deepspace` and `deepspace auth login`, and wait. The Apify scrape and the video clips are billed to their DeepSpace account at the provider's cost; no other keys are needed.
+Run `deepspace auth whoami`. If it fails, ask the user to run `npm install -g deepspace` and `deepspace auth login`, and wait. The Apify scrape and the video clips are billed to their DeepSpace credits; no other keys are needed.
 </step>
 
 <step name="choose_input_mode" priority="first">

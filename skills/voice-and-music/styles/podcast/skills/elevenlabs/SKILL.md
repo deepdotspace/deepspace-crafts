@@ -31,7 +31,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Speech is billed to the user's DeepSpace account at ElevenLabs' per-character price, so no ElevenLabs API key is needed.
+Speech is billed to the user's DeepSpace credits, so no ElevenLabs API key is needed.
 
 ## When to Use This Skill
 

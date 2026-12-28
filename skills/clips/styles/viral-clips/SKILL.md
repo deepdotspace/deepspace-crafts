@@ -14,7 +14,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost (Scribe v2 is under a cent per minute of audio), so they need no ElevenLabs or other API keys.
+Usage is billed to their DeepSpace credits (Scribe v2 is under a cent per minute of audio), so they need no ElevenLabs or other API keys.
 
 ## Principle
 

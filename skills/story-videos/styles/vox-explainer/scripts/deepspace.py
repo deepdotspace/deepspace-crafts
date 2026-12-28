@@ -3,7 +3,7 @@
 DeepSpace client for vox-director.
 
 Every model call runs through the DeepSpace CLI (`deepspace integrations invoke`),
-which bills the user's DeepSpace account at the provider's cost, so no provider
+which bills the user's DeepSpace credits, so no provider
 API keys are needed. Media models run on fal: `fal/run-model` starts a job and
 returns its id, `fal/get-result` polls it.
 

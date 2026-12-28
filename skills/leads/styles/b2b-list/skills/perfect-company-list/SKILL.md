@@ -14,7 +14,7 @@ npm install -g deepspace
 deepspace auth login
 ```
 
-Usage is billed to their DeepSpace account at the provider's cost (a Prospeo company page or enrichment is about $0.025; judging 20 companies with Haiku is a fraction of a cent). Clay still works as an optional alternative if the user already has it; see `clay-workflow.md`.
+Usage is billed to their DeepSpace credits (a Prospeo company page or enrichment is from about $0.025; judging 20 companies with Haiku is a fraction of a cent). Clay still works as an optional alternative if the user already has it; see `clay-workflow.md`.
 
 Database filters fail in two directions at once.
 
